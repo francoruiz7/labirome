@@ -1,0 +1,34 @@
+{
+ "slug": "alerta-por-super-nino-calor-extremo-lluvias-y-floracion-tardia-en-argentina",
+ "titulo": "Alerta por ‘Súper Niño’: calor extremo, lluvias y floración tardía en Argentina",
+ "bajada": "El fenómeno impulsa temperaturas y avisos meteorológicos; especialistas ven señales de retroceso y árboles urbanos, como los jacarandás, florecieron fuera de época.",
+ "cuerpo": [
+  "El Servicio Meteorológico Nacional (SMN) y los medios informan que el llamado “Súper Niño” dejó en la Argentina episodios de calor extremo y una serie de alertas meteorológicas. Según Clarín, rige una alerta amarilla por calor extremo en la Ciudad de Buenos Aires y en cuatro provincias, mientras que el SMN emitió además advertencias por tormentas de nivel amarillo en zonas de Jujuy, Salta, Córdoba, San Luis, Mendoza, La Pampa, Buenos Aires y Río Negro. El diario consignó temperaturas máximas destacadas: Viedma (Río Negro) registró 34,3 °C a las 13, Villa Reynolds (San Luis) 34 °C, Santiago del Estero y San Martín (Mendoza) 33,6 °C, y San Ramón de la Nueva Orán (Salta) 33,4 °C. Clarín también señaló que, por el fenómeno, en la región se produjeron inundaciones en países limítrofes: en Ecuador fuertes lluvias y desbordes obligaron a reubicar 29 recintos electorales, según el Consejo Nacional Electoral citado por ese medio.",
+  "A la vez, hay señales de cambio en la evolución del fenómeno. Clarín reprodujo el análisis del meteorólogo Mauricio Zaldivar, quien explicó que aunque en noviembre la anomalía semanal de Niño 3.4 alcanzó +3,3 °C y la NOAA dio un 60 % de chances de que sea el más intenso desde 1950, “en el oeste asoma una lengua fría, empujada por ráfagas de viento” que los modelos leen como síntoma de agotamiento. Zaldivar indicó que los modelos anticipan un retorno a la neutralidad hacia mediados de 2027 y luego la consolidación de una Niña hacia fines de 2027 o principios de 2028, con cerca del 90 % de probabilidad, según informó Clarín. En paralelo, La Nación describió un efecto local en la Ciudad de Buenos Aires: los jacarandás florecieron tarde y de manera dispersa. El agricultor Carlos Bustazo dijo a LN+ que la falta de radiación solar a fines del invierno y principios de la primavera pudo retrasar la inducción floral, y agregó que la presencia de la chinche de encaje, un insecto desfoliador, también afectó a los árboles; Bustazo estimó que la floración podría extenderse “posiblemente hasta la Navidad”, según publicó La Nación."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "clima",
+  "El Niño"
+ ],
+ "fecha": "2026-11-29T16:15:21-03:00",
+ "importancia": 4,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Súper Niño en Argentina, EN VIVO: hay alerta amarilla por calor extremo en la Ciudad de Buenos Aires y cuatro provincias",
+   "link": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-alerta-amarilla-calor-extremo-ciudad-buenos-aires-provincias_0_31W7f9k88p.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Jacarandás en Buenos Aires: por qué florecieron tarde y qué relación tiene con el fenómeno del Super Niño",
+   "link": "https://www.lanacion.com.ar/sociedad/jacarandas-en-buenos-aires-por-que-florecieron-tarde-y-que-relacion-tiene-con-el-fenomeno-del-super-nid29112026/"
+  }
+ ],
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Buenos_Aires_-_Avenida_Santa_Fe_entre_Maip%C3%BA_y_Esmeralda.jpg/1280px-Buenos_Aires_-_Avenida_Santa_Fe_entre_Maip%C3%BA_y_Esmeralda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Beatrice Murch from Buenos Aires, Argentina / Wikimedia Commons",
+  "licencia": "CC BY 2.0",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Avenida_Santa_Fe_entre_Maip%C3%BA_y_Esmeralda.jpg"
+ }
+}
