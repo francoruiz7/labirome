@@ -1,0 +1,39 @@
+{
+ "slug": "confirmaron-un-caso-de-sarampion-en-un-viajero-que-regreso-de-cancun-a-neuquen",
+ "titulo": "Confirmaron un caso de sarampión en un viajero que regresó de Cancún a Neuquén",
+ "bajada": "Un hombre de 51 años dio positivo por sarampión tras volver de México; las autoridades sanitarias activaron un bloqueo epidemiológico y buscan contactos estrechos.",
+ "cuerpo": [
+  "El Ministerio de Salud de la Nación confirmó un caso de sarampión en un hombre de 51 años que reside en Neuquén y había regresado de Cancún, México, informó Clarín. Según La Nación y Clarín, el hombre llegó a la Argentina el 21 de noviembre y, después de permanecer unas 28 horas en Buenos Aires, viajó a Neuquén el 22 de noviembre. Durante el vuelo hacia Neuquén presentó fiebre de más de 38 °C y el 23 de noviembre desarrolló exantema; la aparición de síntomas ocurrió dentro del periodo de contagiosidad, según informó el Centro Nacional de Enlace de Argentina, a cargo de la Dirección de Epidemiología del Ministerio de Salud.",
+  "La investigación epidemiológica se inició el 24 de noviembre, cuando la sospecha del caso fue reportada al Sistema Nacional de Vigilancia de la Salud, detallaron los medios. La muestra inicial fue tomada en el Hospital Provincial de Neuquén Dr. Eduardo Castro Rendón tras una primera consulta en una clínica privada; el suero dio positivo para anticuerpos IgM, informó La Nación. Posteriormente, el Laboratorio Nacional de Referencia de la ANLIS “Dr. Carlos G. Malbrán” detectó genoma viral de sarampión en orina y secreciones nasofaríngeas mediante real-time PCR, según Clarín y Perfil. El hombre se encuentra clínicamente estable y en aislamiento domiciliario, y las fuentes indican que no se presentó documentación que acredite la aplicación de la vacuna antisarampionosa. Las jurisdicciones involucradas continúan la identificación y el seguimiento de contactos y se aplicaron medidas de bloqueo epidemiológico, añadieron los comunicados citados. Perfil sumó que la alerta se produce en un contexto regional con reaparición del virus y llamó a revisar y completar los esquemas de vacunación con la vacuna triple viral, disponible en centros públicos, según el propio medio."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "salud",
+  "vacunas"
+ ],
+ "fecha": "2026-11-29T23:44:15-03:00",
+ "importancia": 5,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Detectaron un caso de sarampión en un hombre que volvió de un viaje a México: buscan a los contactos estrechos",
+   "link": "https://www.clarin.com/sociedad/detectaron-caso-sarampion-hombre-volvio-viaje-mexico-buscan-contactos-estrechos_0_E8V9SvtbMt.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Confirmaron en Neuquén un caso de sarampión en un hombre de 51 años que viajó a México",
+   "link": "https://www.lanacion.com.ar/sociedad/confirmaron-en-neuquen-un-caso-de-sarampion-en-una-persona-que-viajo-a-mexico-nid29112026/"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "Alerta por sarampión: un hombre que volvió de Cancún dio positivo en Neuquén",
+   "link": "https://www.perfil.com/sociedad/alerta-por-sarampion-un-hombre-que-volvio-de-cancun-dio-positivo-en-neuquen-aHqaE8w1KxD5"
+  }
+ ],
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/WLM2013_Malbran_%281%29.JPG/1280px-WLM2013_Malbran_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Mauricio V. Genta / Wikimedia Commons",
+  "licencia": "CC BY-SA 3.0",
+  "enlace": "https://commons.wikimedia.org/wiki/File:WLM2013_Malbran_(1).JPG"
+ }
+}
