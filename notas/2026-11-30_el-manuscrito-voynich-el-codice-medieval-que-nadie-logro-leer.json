@@ -1,0 +1,42 @@
+{
+ "slug": "el-manuscrito-voynich-el-codice-medieval-que-nadie-logro-leer",
+ "titulo": "El Manuscrito Voynich, el códice medieval que nadie logró leer",
+ "bajada": "Un libro ilustrado en un alfabeto desconocido, fechado entre los siglos XV y XVI, cuya autoría, orden de páginas y contenido siguen siendo un enigma.",
+ "cuerpo": [
+  "Qué pasó, quién y cuándo: el Manuscrito Cifrado de Beinecke —más conocido como Manuscrito Voynich— es un códice ilustrado escrito en una escritura no identificada y producido en Europa Central a fines del siglo XV o durante el XVI, según la Biblioteca Beinecke de Yale. Dataciones por carbono citadas por otros medios sitúan las pieles del pergamino entre 1404 y 1438, con un alto grado de probabilidad, lo que lo ubica en el siglo XV.",
+  "De qué se trata: el volumen contiene unas 240 páginas (con alrededor de 38.000 palabras, según distintas estimaciones) y dibujos que sugieren seis secciones temáticas: plantas, diagramas astronómicos y astrológicos, dibujos relacionados con baños y balneología, medallones cosmológicos, dibujos farmacéuticos de hierbas y raíces, y un tramo final de texto sin ilustraciones que podría reunir recetas, según la Biblioteca de Yale y recopilaciones periodísticas. Las plantas representadas no han podido identificarse con especies conocidas y los diagramas han generado lecturas muy variadas.",
+  "Quiénes lo estudiaron y su recorrido: la trayectoria del códice está relativamente bien documentada: el emperador Rodolfo II lo compró por 600 ducados de oro y creyó que era obra de Roger Bacon; más tarde pasó por manos de boticarios y alquimistas y apareció en el mercado de libros antiguos en 1912, cuando el librero Wilfrid M. Voynich lo adquirió en un colegio jesuita cerca de Roma. Desde 1969 el manuscrito forma parte de la colección Beinecke de Yale.",
+  "Lo que sigue sin aclararse: nadie ha descifrado el llamado “voynichés”. Expertos en criptografía y lingüística no han logrado traducirlo y persiste incluso la duda de si el texto codifica un mensaje o simula uno. Una hipótesis reciente, planteada por Colin Layfield y Lisa Fagin Davis y divulgada en Digital Medievalist, sugiere además que el libro podría estar encuadernado en un orden equivocado desde el siglo XV, lo que complicaría lecturas coherentes.",
+  "En suma, y como recuerda el divulgador citado en Cadena SER, «no sabemos quién lo escribió»; el Manuscrito Voynich sigue siendo, según diversas fuentes, uno de los grandes enigmas de la escritura medieval."
+ ],
+ "seccion": "Bizarras",
+ "etiquetas": [
+  "Manuscrito Voynich",
+  "Historia"
+ ],
+ "fecha": "2026-11-30T21:06:08-03:00",
+ "importancia": 4,
+ "fuentes": [
+  {
+   "medio": "beinecke.library.yale.edu",
+   "titulo": "The Beinecke Cipher (Voynich) Manuscript | Yale Library",
+   "link": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
+  },
+  {
+   "medio": "amp.dw.com",
+   "titulo": "El libro más enigmático lleva 600 años sin leerse. Ahora hay una pista (DW en español)",
+   "link": "https://amp.dw.com/es/el-manuscrito-m%C3%A1s-misterioso-del-mundo-lleva-600-a%C3%B1os-sin-que-nadie-lo-lea-una-nueva-hip%C3%B3tesis-podr%C3%ADa-cambiarlo-todo/a-79746498"
+  },
+  {
+   "medio": "cadenaser.com",
+   "titulo": "El misterio tras el Manuscrito Voynich: nadie sabe quién lo escribió, qué dice ni en qué idioma está (Cadena SER)",
+   "link": "https://cadenaser.com/nacional/2026/01/23/el-misterio-tras-el-manuscrito-voynich-nadie-sabe-quien-lo-escribio-que-dice-ni-en-que-idioma-esta-cadena-ser/?primarySection=/actualidad/sociedad"
+  }
+ ],
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Voynich_Manuscript_%28178%29.jpg/1280px-Voynich_Manuscript_%28178%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Unknown author Unknown author / Wikimedia Commons",
+  "licencia": "Public domain",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(178).jpg"
+ }
+}
