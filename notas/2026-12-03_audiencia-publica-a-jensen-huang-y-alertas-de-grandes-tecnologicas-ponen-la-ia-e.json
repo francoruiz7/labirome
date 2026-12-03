@@ -1,0 +1,49 @@
+{
+ "slug": "audiencia-publica-a-jensen-huang-y-alertas-de-grandes-tecnologicas-ponen-la-ia-e",
+ "titulo": "Audiencia pública a Jensen Huang y alertas de grandes tecnológicas ponen la IA en el centro del debate",
+ "bajada": "El CEO de Nvidia declaró ante el Senado por presuntos desvíos de chips y medidas internas; al mismo tiempo, empresas y autoridades advierten sobre riesgos en cifrado y surgen nuevas regulaciones en la UE.",
+ "cuerpo": [
+  "Este jueves Jensen Huang, CEO de Nvidia, compareció en una audiencia pública ante el Comité de Banca del Senado de Estados Unidos, en medio de cuestionamientos sobre el presunto desvío de chips a China y la gestión interna de la compañía, según informó Infobae.",
+  "En su declaración preparada, Huang negó haber filtrado información confidencial a Alice Huang: “nunca le proporcioné información sensible o confidencial”, y afirmó que “el desvío no es aceptable y no será tolerado”, de acuerdo con Infobae. El ejecutivo anunció además que nombrarán a un director de cumplimiento, sumarán un vicepresidente de inteligencia global y desplegarán una herramienta llamada Fleet Intelligence para rastrear contrabando, según la misma fuente.",
+  "La comparecencia ocurre luego de días de turbulencia en el Congreso: el asesor general de Nvidia, Tim Teter, habría contradicho partes de la defensa de Huang y Brian Mast, que preside el Comité de Asuntos Exteriores, describió los controles internos de la empresa como “lo opuesto a riguroso”, informó Infobae. En el Senado, los interrogatorios estarán encabezados por los senadores Tim Scott y Elizabeth Warren, dijeron las mismas crónicas.",
+  "Mientras tanto, un grupo de grandes empresas tecnológicas —entre ellas OpenAI, Anthropic, Microsoft y Google, además de Cloudflare, Amazon, Oracle y Apple— emitió un llamado urgente para que las organizaciones refuercen sus sistemas de seguridad y aceleren la migración a criptografía poscuántica ante hallazgos vinculados a la IA que podrían afectar el cifrado, según Clarín. La Agencia de Seguridad Nacional (NSA) afirmó que esos descubrimientos podrían representar una “amenaza significativa”, aunque no constituyen una “amenaza inmediata y generalizada”, indicó Clarín.",
+  "En el plano corporativo, la directora financiera de Nvidia, Colette Kress, aseguró que “todo sigue intacto” respecto de los planes y el crecimiento de la compañía tras la inestabilidad en la cúpula, y confirmó que Nvidia colaborará con investigaciones regulatorias, según TN. Kress hizo esas declaraciones durante la presentación de resultados y en una conferencia del sector.",
+  "A la vez, la Unión Europea puso en marcha una nueva norma que prohíbe herramientas de IA para generar desnudos falsos sin consentimiento y prevé sanciones que alcanzan 35 millones de euros o equivalen al 7% de la facturación anual mundial, según publicó Ámbito. La regulación apunta a los llamados “nudifiers” y obliga a las plataformas a implementar mecanismos para prevenir usos indebidos, explicó la cobertura."
+ ],
+ "seccion": "Internacional",
+ "etiquetas": [
+  "Inteligencia artificial",
+  "Nvidia",
+  "Regulación"
+ ],
+ "fecha": "2026-12-03T10:25:34-03:00",
+ "importancia": 8,
+ "fuentes": [
+  {
+   "medio": "Infobae",
+   "titulo": "La audiencia pública de Jensen Huang en el Senado de Estados Unidos en vivo hoy 3 de diciembre",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/03/la-audiencia-publica-de-jensen-huang-en-el-senado-de-estados-unidos-en-vivo-hoy-3-de-diciembre/"
+  },
+  {
+   "medio": "Clarín",
+   "titulo": "Las empresas tecnológicas hacen un llamado urgente para que se mejore la seguridad ante la amenaza de la IA",
+   "link": "https://www.clarin.com/mundo/empresas-tecnologicas-hacen-llamado-urgente-mejore-seguridad-amenaza-ia_0_CSETzHybHi.html"
+  },
+  {
+   "medio": "TN",
+   "titulo": "“Todo sigue intacto”, aseguró la ejecutiva que reemplazó a Jensen Huang en Nvidia durante 11 días",
+   "link": "https://tn.com.ar/tecno/novedades/2026/12/03/todo-sigue-intacto-aseguro-la-ejecutiva-que-reemplazo-a-jensen-huang-en-nvidia-durante-11-dias/"
+  },
+  {
+   "medio": "Ámbito",
+   "titulo": "La UE impondrá multas millonarias a las empresas que permitan crear desnudos falsos con inteligencia artificial",
+   "link": "https://www.ambito.com/mundo/la-ue-impondra-multas-millonarias-las-empresas-que-permitan-crear-desnudos-falsos-inteligencia-artificial-n6352012"
+  }
+ ],
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/1280px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Coolcaesar / Wikimedia Commons",
+  "licencia": "CC BY-SA 4.0",
+  "enlace": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
+ }
+}

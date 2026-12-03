@@ -1,0 +1,39 @@
+{
+ "slug": "la-onu-alerta-que-el-super-nino-seguira-hasta-marzo-y-obliga-a-prepararse-por-ll",
+ "titulo": "La ONU alerta que el “Súper Niño” seguirá hasta marzo y obliga a prepararse por lluvias e inundaciones",
+ "bajada": "La Organización Meteorológica Mundial prevé que el fenómeno, el más intenso registrado, se mantendrá hasta marzo y podría prolongarse hasta mayo; en el AMBA ya hubo anegamientos y el Servicio de Hidrografía Naval proyectó subas del estuario.",
+ "cuerpo": [
+  "La Organización Meteorológica Mundial (OMM) pronosticó que el fenómeno conocido como El Niño, calificado por la ONU como “el más intenso jamás registrado”, se mantendrá con casi certeza hasta marzo y tiene cerca de un 80% de probabilidad de prolongarse hasta mayo, según informó Clarín y La Nación citando el comunicado de la agencia. La OMM y la ONU advirtieron que el episodio intensificará temperaturas extremas y cambios en los patrones de precipitación, con riesgos tanto de inundaciones como de sequías y efectos en las economías y las cadenas de suministro. En ese sentido, el secretario general de la ONU, António Guterres, dijo que “El Niño más fuerte jamás registrado está convirtiendo un mundo ya sobrecalentado en una olla a presión planetaria”. La jefa de la OMM, Celeste Saulo, afirmó que el fenómeno tiene una “intensidad excepcional” y advirtió: “Este El Niño hará daño. Ya está haciendo daño”.",
+  "En la Argentina las consecuencias ya se hicieron sentir: Clarín reportó calles anegadas e intervenciones de urgencia en Tigre y Quilmes ante la sudestada y la crecida del Río de la Plata, y señaló que el organismo encargado de prevenir crecidas del Servicio de Hidrografía Naval (SHN) estimó que el estuario podría elevarse hasta 1,80 metros por encima de las marcas de marea. La Nación añadió que las primeras semanas de diciembre podrían mostrar lluvias escasas en parte de la región pampeana, pero tormentas intensas en el norte y máximos de precipitación en otras zonas cuando el episodio alcance su pico en diciembre o enero. En la región, Infobae y reportes desde Perú muestran además preocupación por el avance de las lluvias hacia la costa —incluida la zona sur de Lima— donde ya se registraron empozamientos y daños en viviendas precarias; los informes anticipan acumulados que en algunos lugares podrían llegar a superar los 5 a 10 milímetros entre enero y marzo. Las fuentes coinciden en que las autoridades y la población deben prepararse ante una temporada con mayor volatilidad climática."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "El Niño",
+  "clima"
+ ],
+ "fecha": "2026-12-03T10:26:36-03:00",
+ "importancia": 8,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Súper Niño en Argentina, EN VIVO: cuándo llegará el pico de las lluvias y cuáles serán las provincias más afectadas",
+   "link": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-llegara-pico-lluvias-provincias-afectadas_0_ZDwJHhcKVu.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó como “el más intenso” de la historia moderna",
+   "link": "https://www.lanacion.com.ar/sociedad/super-nino-2026-que-se-espera-en-la-argentina-y-el-mundo-del-fenomeno-que-la-onu-califico-como-el-nid03122026/"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "Lluvias de El Niño amenazan la zona sur de Lima: se prevé acumulados de hasta 10 milímetros",
+   "link": "https://www.infobae.com/peru/2026/12/03/lluvias-de-el-nino-amenazan-la-zona-sur-de-lima-se-preve-acumulados-de-hasta-10-milimetros/"
+  }
+ ],
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rio_de_la_Plata_BA_2.JPG/1280px-Rio_de_la_Plata_BA_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Earth Sciences and Image Analysis Laboratory, NASA Johnson Space Center / Wikimedia Commons",
+  "licencia": "Public domain",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Rio_de_la_Plata_BA_2.JPG"
+ }
+}
