@@ -1,0 +1,39 @@
+{
+ "slug": "el-super-nino-eleva-la-alerta-calor-extremo-tormentas-y-crecidas-en-argentina-y",
+ "titulo": "El Súper Niño eleva la alerta: calor extremo, tormentas y crecidas en Argentina y la región",
+ "bajada": "Organismos internacionales y provinciales advierten que el fenómeno, con pico en diciembre o enero y posible duración hasta mayo, traerá temperaturas extremas, lluvias intensas en algunas zonas y crecidas que ya impactan en Mendoza.",
+ "cuerpo": [
+  "El fenómeno conocido como Súper Niño ya muestra efectos concretos en la región y despierta advertencias de organismos internacionales y provinciales. Según informó Perfil, la Organización Meteorológica Mundial (OMM) advirtió que este episodio podría convertirse en el más intenso desde que hay registros y estimó que sus consecuencias podrían extenderse hasta mayo, con un pico entre diciembre y enero. La jefa de la OMM, Celeste Saulo, afirmó que “este El Niño hará daño. Ya está haciendo daño”, y señaló que las categorías habituales son insuficientes para describir la intensidad del evento. El secretario general de Naciones Unidas, António Guterres, también alertó sobre el aumento del calor y los cambios en las precipitaciones que se prolongarán después del peak. La OMM y otros servicios meteorológicos anticipan en Argentina un escenario de contrastes: lluvias intensas en algunas regiones, ausencia de precipitaciones en otras y temperaturas que podrían alcanzar hasta 45 grados en el norte, según Perfil. Además, la OCDE —citada por Clarín— advirtió que el impacto económico será desigual en América Latina; Aida Caldera señaló que “el impacto sobre la actividad será muy diferente” entre países, y mencionó que en Argentina podría haber efectos favorables para la producción agrícola, mientras que naciones como Perú, Chile y Colombia estarían más expuestas a daños.",
+  "Los efectos ya se sienten en territorio argentino. La Nación informó que en Mendoza los deshielos y las tormentas aumentaron los caudales de los ríos, dejaron los diques al límite y motivaron advertencias a la población para que evite espejos de agua, canales y lechos. En el Gran Mendoza, el aporte al dique Potrerillos alcanza los 110 metros cúbicos por segundo —más de dos veces el caudal medio histórico de 45 m³/s— y las autoridades del Departamento General de Irrigación estiman que dentro de 15 a 20 días será preciso abrir el descargador de fondo. Esa operación y la turbidez del agua podrían provocar cortes en el suministro de agua potable, según confirmó el organismo citado por La Nación. A su vez, Clarín consignó que la NASA detectó mediante satélites ondas oceánicas que ya elevaron el nivel del mar en la costa de California entre 30 y 40 centímetros, un dato que subraya la escala global del fenómeno. En conjunto, los organismos recomiendan precaución ante tormentas y crecidas y piden prepararse para meses de temperaturas extremas e inestabilidad."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "Clima",
+  "El Niño"
+ ],
+ "fecha": "2026-12-05T16:15:45-03:00",
+ "importancia": 7,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Súper Niño en Argentina, EN VIVO: cómo estará el clima el fin de semana XXL y para cuándo se esperan tormentas",
+   "link": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-clima-fin-semana-xxl-esperan-tormentas_0_DqGGXVAsFK.html"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "Súper Niño 2026: anticipan temperaturas de hasta 45 grados y lluvias extremas en la Argentina",
+   "link": "https://www.perfil.com/nea/super-nino-2026-anticipan-temperaturas-de-hasta-45-grados-y-lluvias-extremas-en-la-argentina-aR0lg0C3f34G"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Ya se siente al Súper Niño: los deshielos y tormentas provocan crecidas, diques al límite y cortes de agua en zonas andinas",
+   "link": "https://www.lanacion.com.ar/sociedad/ya-se-siente-al-super-nino-los-deshielos-y-tormentas-provocan-crecidas-diques-al-limite-y-cortes-de-nid05122026/"
+  }
+ ],
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Embalse_Potrerillos_y_dique.JPG/1280px-Embalse_Potrerillos_y_dique.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Dario Alpern / Wikimedia Commons",
+  "licencia": "CC BY-SA 3.0",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Embalse_Potrerillos_y_dique.JPG"
+ }
+}
