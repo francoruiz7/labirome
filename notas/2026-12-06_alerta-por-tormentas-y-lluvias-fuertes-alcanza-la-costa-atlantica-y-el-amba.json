@@ -1,0 +1,47 @@
+{
+ "slug": "alerta-por-tormentas-y-lluvias-fuertes-alcanza-la-costa-atlantica-y-el-amba",
+ "titulo": "Alerta por tormentas y lluvias fuertes alcanza la costa atlántica y el AMBA",
+ "bajada": "El Servicio Meteorológico Nacional emitió advertencias amarillas y naranjas por tormentas; ayer cayeron granizo y ráfagas en localidades bonaerenses y crecen las alertas por un posible 'Súper Niño'.",
+ "cuerpo": [
+  "Una serie de alertas meteorológicas por tormentas afectó ayer a la costa atlántica bonaerense y al Área Metropolitana de Buenos Aires (AMBA), según informó el Servicio Meteorológico Nacional (SMN). El organismo ubicó áreas bajo nivel amarillo y, en algunas provincias, en nivel naranja, por fenómenos que incluyen ráfagas, caída de granizo y fuertes precipitaciones.",
+  "Minutos después de las 17 se desataron chaparrones en localidades como Necochea y Pinamar, donde vecinos y turistas registraron intensa actividad: ráfagas de viento, caída de granizo sobre vehículos y trabajadores gastronómicos sujetando sombrillas para evitar que se las llevara el viento, de acuerdo con reportes de La Nación y Perfil. El SMN llegó a emitir, para la región de la costa, un aviso a muy corto plazo por tormentas fuertes que rigió por unas dos horas.",
+  "El área metropolitana quedó bajo alerta amarilla para la noche, con probables tormentas de variada intensidad, algunas localmente fuertes, y precipitaciones concentradas en períodos cortos. El SMN advirtió sobre actividad eléctrica frecuente, ocasional granizo y ráfagas que podrían alcanzar hasta 90 km/h, así como valores de precipitación acumulada estimados entre 30 y 70 milímetros, según consignaron Ámbito y Perfil.",
+  "A nivel nacional, el mapa de avisos incluye a provincias del noreste como Formosa —donde se reportó nivel naranja por lluvias fuertes, granizo y ráfagas— y otras jurisdicciones con alertas amarillas como Corrientes, Chaco, Misiones, Santa Fe, Córdoba, San Luis y Mendoza, informó Ámbito.",
+  "Además, especialistas reunidos en un encuentro citado por Clarín señalaron la alta probabilidad de un «Súper Niño» hacia fines de 2026 y comienzos de 2027, un fenómeno que podría incrementar la ocurrencia de lluvias torrenciales y complicar el escenario sanitario por el dengue. Los mismos especialistas vincularon tanto el exceso como la falta de agua con condiciones que favorecen la reproducción del mosquito transmisor, según la cobertura de Clarín."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "clima",
+  "SMN"
+ ],
+ "fecha": "2026-12-06T23:33:23-03:00",
+ "importancia": 6,
+ "fuentes": [
+  {
+   "medio": "La Nación",
+   "titulo": "Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en la Ciudad",
+   "link": "https://www.lanacion.com.ar/sociedad/temporal-en-la-costa-atlantica-y-alerta-meteorologica-por-tormentas-fuertes-en-la-ciudad-nid06122026/"
+  },
+  {
+   "medio": "Ámbito",
+   "titulo": "Alerta amarilla por tormentas y calor extremo: cuáles son las provincias afectadas este domingo y cómo seguirá el clima en el AMBA",
+   "link": "https://www.ambito.com/informacion-general/alerta-amarilla-tormentas-y-calor-extremo-cuales-son-las-provincias-afectadas-este-domingo-y-como-seguira-el-clima-el-amba-n6353035"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "Alerta amarilla por tormentas fuertes, granizo y ráfagas de hasta 90 km/h en el AMBA y cinco provincias",
+   "link": "https://www.perfil.com/clima/alerta-amarilla-por-tormentas-hoy-que-zonas-de-buenos-aires-estan-en-riesgo-a50-bgd-aZIjo6N5J1x9"
+  },
+  {
+   "medio": "Clarín",
+   "titulo": "\"Súper Niño, ¿Súper Dengue?\": especialistas advierten sobre el riesgo de que el fenómeno climático impulse la propagación de la enfermedad",
+   "link": "https://www.clarin.com/sociedad/super-nino-super-dengue-especialistas-advierten-riesgo-fenomeno-climatico-impulse-propagacion-enfermedad_0_oa8sSsPR0O.html"
+  }
+ ],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1721227319453-40a55a1bf47d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8MXx8c3Rvcm0lMjBjbG91ZHMlMjBiZWFjaHxlbnwxfDB8fHwxNzk2NjEwODA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Sotiris Savvides / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/a-storm-rolls-in-over-a-rocky-beach-Tdx-C8x9QpM"
+ }
+}
