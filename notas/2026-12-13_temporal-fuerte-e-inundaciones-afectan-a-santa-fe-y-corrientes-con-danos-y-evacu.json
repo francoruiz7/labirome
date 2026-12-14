@@ -1,0 +1,35 @@
+{
+ "slug": "temporal-fuerte-e-inundaciones-afectan-a-santa-fe-y-corrientes-con-danos-y-evacu",
+ "titulo": "Temporal fuerte e inundaciones afectan a Santa Fe y Corrientes con daños y evacuados",
+ "bajada": "Las intensas lluvias provocaron desbordes, cortes de ruta y daños materiales en varias localidades de ambas provincias durante el fin de semana.",
+ "cuerpo": [
+  "Un fuerte temporal azotó distintas zonas de Corrientes y Santa Fe, generando inundaciones, destrozos y evacuaciones, según informaron medios locales y fuentes oficiales. En Corrientes, la crecida del arroyo Chimiray en Colonia Liebig provocó que el agua ingresara en viviendas y cortara el tránsito en el puente que une esa localidad con Apóstoles, Misiones. La Dirección Provincial de Vialidad de Misiones debió cerrar el paso vehicular en la zona debido a que el nivel del arroyo superó la estructura y anegó la calzada. Familias fueron evacuadas y se reforzaron los operativos de asistencia, aunque enfrentaron dificultades por la acumulación de agua. En la región se registraron más de 130 milímetros de lluvia durante la jornada, sumado a precipitaciones aguas arriba.",
+  "Por el lado de Santa Fe, tormentas con abundantes lluvias, ráfagas de viento y granizo provocaron diversos daños. En la localidad de La Brava, al noreste de la provincia, se voló el techo de un club, se derrumbó una torre de telefonía y una escuela sufrió daños, sin que se reportaran heridos. También se registraron fuertes precipitaciones en Santa Fe capital, Firmat y Venado Tuerto. En esta última localidad, los Bomberos Voluntarios intervinieron por caída de árboles y vuelco parcial de un techo. En Firmat, el municipio informó que en sólo 15 minutos cayeron 30 milímetros y un total acumulado de 50 milímetros. Personal municipal trabajó para limpiar y liberar desagües y agilizar el escurrimiento del agua en las calles. El fenómeno fue precedido por una alerta naranja emitida por el Servicio Meteorológico Nacional."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "temporal",
+  "inundaciones",
+  "Santa Fe"
+ ],
+ "fecha": "2026-12-13T23:29:40-03:00",
+ "importancia": 7,
+ "fuentes": [
+  {
+   "medio": "TN",
+   "titulo": "Corrientes: el desborde del arroyo Chimiray inundó casas en Colonia Liebig y cortó el paso a Misiones",
+   "link": "https://tn.com.ar/sociedad/2026/12/13/corrientes-el-desborde-del-arroyo-chimiray-inundo-casas-en-colonia-liebig-y-corto-el-paso-a-misiones/"
+  },
+  {
+   "medio": "Clarín",
+   "titulo": "Tormenta y destrozos en Santa Fe: se cayó una torre de telefonía y se voló el techo de un club en La Brava",
+   "link": "https://www.clarin.com/sociedad/tormenta-destrozos-santa-fe-cayo-torre-telefonia-volo-techo-club-brava_0_VF0zVkgeCD.html"
+  }
+ ],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1761252987176-c450c43f5cbb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8M3x8Zmxvb2RlZCUyMHN0cmVldHxlbnwxfDB8fHwxNzk3MjE1MzgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Aldward Castillo / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/cars-driving-through-a-flooded-street-during-a-storm-Tf7ysdubEHE"
+ }
+}
