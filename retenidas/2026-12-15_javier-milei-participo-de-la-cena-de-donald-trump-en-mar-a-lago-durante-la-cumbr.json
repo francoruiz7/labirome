@@ -1,0 +1,52 @@
+{
+ "slug": "javier-milei-participo-de-la-cena-de-donald-trump-en-mar-a-lago-durante-la-cumbr",
+ "titulo": "Javier Milei participó de la cena de Donald Trump en Mar-a-Lago durante la cumbre del G20",
+ "bajada": "El presidente argentino asistió al encuentro en la residencia privada de Trump junto al canciller Pablo Quirno, en el marco de la primera jornada de la cumbre en Miami.",
+ "cuerpo": [
+  "El presidente argentino, Javier Milei, participó este lunes por la noche en la cena que organizó el presidente de Estados Unidos, Donald Trump, en su propiedad privada Mar-a-Lago, ubicada en Palm Beach.",
+  "Tras la comida, los líderes y sus delegaciones volvieron al complejo de golf para continuar con la agenda, que se extenderá hasta el martes 16 de diciembre, cuando se concrete el traspaso de la presidencia pro tempore del G20 desde Estados Unidos hacia el Reino Unido."
+ ],
+ "seccion": "Política",
+ "etiquetas": [
+  "Javier Milei",
+  "G20"
+ ],
+ "fecha": "2026-12-15T05:40:30-03:00",
+ "importancia": 9,
+ "fuentes": [
+  {
+   "medio": "La Nación",
+   "titulo": "Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa del cierre de la cumbre",
+   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-en-el-g20-que-hay-que-correr-al-estado-del-nid15122026/"
+  },
+  {
+   "medio": "Ámbito",
+   "titulo": "Javier Milei participó de la cena de Donald Trump en Mar-a-Lago por el G20",
+   "link": "https://www.ambito.com/politica/javier-milei-participo-la-cena-donald-trump-mar-a-lago-el-g20-n6355892"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "Milei hablará sobre energía e inteligencia artificial ante Trump y líderes del G20",
+   "link": "https://www.perfil.com/politica/milei-hablara-sobre-energia-e-inteligencia-artificial-ante-trump-y-lideres-del-g20-aAuEn8p3DvNG"
+  },
+  {
+   "medio": "TN",
+   "titulo": "Cumbre del G20: Javier Milei participó de una cena que organizó Trump para agasajar a los líderes mundiales",
+   "link": "https://tn.com.ar/internacional/2026/12/14/cumbre-del-g20-trump-organizo-una-cena-para-agasajar-a-los-lideres-mundiales-en-su-residencia-de-mar-a-lago/"
+  }
+ ],
+ "observaciones": [
+  {
+   "dato": "El presidente argentino asistió al encuentro en la residencia privada de Trump junto al canciller Pablo Quirno",
+   "problema": "En las fuentes aparece Pablo Quirno como canciller acompañando a Javier Milei, lo cual no corresponde con cargos actuales o conocidos (no respaldado como canciller).",
+   "gravedad": "grave"
+  }
+ ],
+ "copias": [],
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Javier_Milei_VIVA_24_%285%29.jpg/1280px-Javier_Milei_VIVA_24_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Vox España / Wikimedia Commons",
+  "licencia": "CC0",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Javier_Milei_VIVA_24_(5).jpg"
+ }
+}
