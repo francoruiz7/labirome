@@ -1,0 +1,44 @@
+{
+ "slug": "argentina-entra-en-recesion-tecnica-con-caida-del-pbi-del-1-6-en-el-tercer-trime",
+ "titulo": "Argentina entra en recesión técnica con caída del PBI del 1,6% en el tercer trimestre",
+ "bajada": "El INDEC confirmó que la economía se contrajo dos trimestres seguidos, con fuerte caída en la inversión y exportaciones negativas, pese a leve aumento en el consumo privado y público.",
+ "cuerpo": [
+  "La economía argentina entró en recesión técnica durante el tercer trimestre de 2026 al registrar una caída del Producto Bruto Interno (PBI) del 1,6% respecto al trimestre anterior, según informó el Instituto Nacional de Estadística y Censos (INDEC). Este dato confirma la baja en dos periodos consecutivos, luego de que el segundo trimestre hubiera sufrido un retroceso del 1%, y se suma a una caída interanual del 1,3% en el período julio-septiembre frente al mismo trimestre de 2025.",
+  "El informe estadístico reveló que el peor registro se dio en la formación bruta de capital fijo, con una caída del 4,1% en el trimestre y de 11,3% interanual, marcando el sexto trimestre consecutivo en negativo para la inversión. También se registraron descensos en las exportaciones, que cayeron 3% en comparación trimestral, aunque aumentaron 1,2% interanual. En contraste, el consumo privado creció 0,9% en términos desestacionalizados y el consumo público 0,2%, pero ambos tuvieron bajas en la comparación interanual, mientras sectores como la industria manufacturera y la intermediación financiera disminuyeron significativamente, con bajas de 3,7% y 5,8% respectivamente. Por otro lado, sectores como pesca, explotación de minas y canteras y hoteles y restaurantes mostraron crecimientos interanuales positivos."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "PBI",
+  "recesión técnica"
+ ],
+ "fecha": "2026-12-16T17:17:34-03:00",
+ "importancia": 10,
+ "fuentes": [
+  {
+   "medio": "Ámbito",
+   "titulo": "Recesión confirmada: el PBI cayó 1,6% en el tercer trimestre, con un nuevo desplome en la inversión",
+   "link": "https://www.ambito.com/economia/recesion-confirmada-el-pbi-cayo-16-el-tercer-trimestre-un-nuevo-desplome-la-inversion-n6356636"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "La economía entró en recesión técnica tras caer 1,6% en el tercer trimestre del año, según el INDEC",
+   "link": "https://www.perfil.com/economia/segun-el-indec-la-economia-entro-en-recesion-tras-caer-en-el-tercer-trimestre-del-ano-ayPmQ2m63kbi"
+  },
+  {
+   "medio": "El Cronista",
+   "titulo": "El PBI cayó 1,6% en el tercer trimestre y se confirmó que la economía entró en recesión técnica",
+   "link": "https://www.cronista.com/economia-politica/el-pbi-cayo-16-en-el-tercer-trimestre-y-se-confirmo-que-la-economia-entro-en-recesion-tecnica/"
+  },
+  {
+   "medio": "TN",
+   "titulo": "El PBI cayó en el tercer trimestre del año y se confirma que la Argentina entró en recesión técnica",
+   "link": "https://tn.com.ar/economia/2026/12/16/el-pbi-cayo-en-el-tercer-trimestre-del-ano-y-se-confirma-que-la-argentina-entro-en-recesion-tecnica/"
+  }
+ ],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1694198252901-e2030475bb73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8Mnx8ZWNvbm9taWMlMjBhY3Rpdml0eSUyMGFyZ2VudGluYXxlbnwxfDB8fHwxNzk3NDUyMjU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Agustín Anichini / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/a-crowd-of-people-walking-down-a-street-next-to-tall-buildings-Kq4eyAQEyog"
+ }
+}

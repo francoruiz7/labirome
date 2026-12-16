@@ -1,0 +1,68 @@
+{
+ "slug": "camara-de-casacion-confirma-procesamientos-en-la-causa-de-corrupcion-en-la-andis",
+ "titulo": "Cámara de Casación confirma procesamientos en la causa de corrupción en la ANDIS",
+ "bajada": "La Sala II ratificó los procesamientos contra Diego Spagnuolo, Miguel Ángel Calvete, su hija Ornella y otros implicados por asociación ilícita y fraude en la Agencia Nacional de Discapacidad.",
+ "cuerpo": [
+  "La Cámara Federal de Casación Penal confirmó este miércoles los procesamientos por asociación ilícita, fraude y otros delitos contra Diego Spagnuolo, ex titular de la Agencia Nacional de Discapacidad (ANDIS), y varios acusados más, entre los que se encuentran el mediador Miguel Ángel Calvete y su hija Ornella Calvete.",
+  "La decisión mantiene firme los embargos millonarios y rechaza los recursos presentados por las defensas para anular esas medidas, avalando las resoluciones de instancias anteriores."
+ ],
+ "seccion": "Policiales",
+ "etiquetas": [
+  "Corrupción",
+  "ANDIS",
+  "Justicia"
+ ],
+ "fecha": "2026-12-16T17:18:17-03:00",
+ "importancia": 8,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Corrupción en la ANDIS: Casación confirmó el procesamiento de Spagnuolo, que quedó a un paso del juicio oral por asociación ilícita y fraude",
+   "link": "https://www.clarin.com/politica/corrupcion-andis-casacion-confirmo-procesamiento-spagnuolo-quedo-paso-juicio-oral-asociacion-ilicita-fraude_0_Rs6yja8R3T.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Causa Andis: la Cámara de Casación confirmó los procesamientos de Spagnuolo, Calvete y su hija",
+   "link": "https://www.lanacion.com.ar/politica/causa-andis-la-camara-de-casacion-confirmo-los-procesamientos-de-calvete-y-su-hija-la-funcionaria-nid16122026/"
+  },
+  {
+   "medio": "Ámbito",
+   "titulo": "ANDIS: Casación ratificó los procesamientos de Diego Spagnuolo y otros acusados por el esquema de coimas",
+   "link": "https://www.ambito.com/politica/andis-casacion-ratifico-los-procesamientos-diego-spagnuolo-y-otros-acusados-el-esquema-coimas-n6356616"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "ANDIS: Casación rechazó los planteos de Diego Spagnuolo, Miguel Ángel Calvete y su hija Ornella en la causa por coimas",
+   "link": "https://www.perfil.com/politica/andis-casacion-rechazo-los-planteos-de-diego-spagnuolo-miguel-angel-calvete-y-su-hija-ornella-en-la-causa-por-coimas-axELa6N2WUVU"
+  }
+ ],
+ "observaciones": [
+  {
+   "dato": "La causa investiga un esquema de corrupción que habría funcionado dentro de ANDIS entre diciembre de 2023 y octubre de 2024.",
+   "problema": "El material indica que el periodo investigado es entre diciembre de 2023 y octubre de 2025, no 2024.",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "El perjuicio al Estado se estima en más de 30.000 millones de pesos.",
+   "problema": "El material detalla un monto específico de 30.337.220.919,77 pesos, más preciso que la redacción general de la nota.",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "Los procesamientos incluyen además a Daniel Garbellini, ex administrador del programa Incluir Salud, y Pablo Atchabahian, considerado un lobista del entramado, entre otros imputados.",
+   "problema": "En el material Pablo Atchabahian es mencionado explícitamente como lobista, pero no se especifica si Daniel Garbellini es ex administrador del programa Incluir Salud, aunque se indica que administraba dicho programa, por lo que es un detalle de denominación.",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "La Sala II, integrada por los jueces Alejandro Slokar, Ángela Ledesma y Guillermo Yacobucci",
+   "problema": "Este dato está claramente respaldado en el material.",
+   "gravedad": ""
+  }
+ ],
+ "copias": [],
+ "imagen": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Palacio_de_Justicia_Buenos_Aires_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Unknown author Unknown author / Wikimedia Commons",
+  "licencia": "Public domain",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Palacio_de_Justicia_Buenos_Aires_1910.jpg"
+ }
+}
