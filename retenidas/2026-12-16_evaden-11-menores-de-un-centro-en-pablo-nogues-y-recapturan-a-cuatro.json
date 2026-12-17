@@ -1,0 +1,115 @@
+{
+ "slug": "evaden-11-menores-de-un-centro-en-pablo-nogues-y-recapturan-a-cuatro",
+ "titulo": "Evaden 11 menores de un centro en Pablo Nogués y recapturan a cuatro",
+ "bajada": "Los prófugos iniciaron un motín, tomaron rehenes y quemaron colchones. La Justicia indaga a cuatro adolescentes capturados por evasión y lesiones.",
+ "cuerpo": [
+  "Un total de 11 menores se fugaron el martes por la tarde del Centro de Recepción y Ubicación (CREU) de Pablo Nogués, en Malvinas Argentinas, provincia de Buenos Aires, según informó Clarín. El escape se produjo cuando los internos aprovecharon la merienda para tomar por sorpresa a dos trabajadoras, a quienes mantuvieron como rehenes y amenazaron con armas blancas. Además, provocaron un incendio con colchones para ocultar la apertura de una reja por donde escaparon.",
+  "Tras la fuga, la Policía bonaerense desplegó un operativo que permitió recapturar a cuatro de los adolescentes, que tienen entre 16 y 17 años y cuentan con antecedentes por robos agravados y tentativa de homicidio, según reportaron Clarín, La Nación, TN e Infobae. Cuatro de los capturados serán indagados por cargos que incluyen evasión, lesiones leves y privación ilegal de la libertad. Por su parte, aún permanecen prófugos siete menores, algunos imputados por robos con armas, tenencia ilegal y otras causas penales. Las investigaciones están a cargo de la Fiscalía de Responsabilidad Penal Juvenil de San Martín y continúan operativos para hallar a los restantes.",
+  "El centro de menores, el más importante de la provincia con 96 plazas y ubicado en Grand Bourg, ha registrado incidentes previos, incluida la muerte de un interno en 2020 y la apertura y cierre en años recientes. Actualmente depende del Organismo Provincial de Niñez y Adolescencia de Buenos Aires. Según informaron las autoridades, el motín comenzó con gritos, lanzamiento de objetos y alteración del orden, lo que facilitó la fuga por los muros perimetrales tras violentar las rejas.",
+  "Durante el episodio, una de las asistentes sociales embarazadas fue amenazada con armas caseras, lo que causó heridas leves y un fuerte daño psicológico a las víctimas. Los prófugos utilizaban armas blancas improvisadas como puntas y facas, y algunos tenían cargos por hechos cometidos en banda y con el uso de armas, según detalló La Nación. El gobierno bonaerense informó sobre las medidas adoptadas y aseguró que los jóvenes son intensamente buscados y que el orden fue restablecido en el establecimiento el mismo día de la fuga."
+ ],
+ "seccion": "Policiales",
+ "etiquetas": [
+  "fuga de menores",
+  "Pablo Nogués",
+  "Policía Bonaerense"
+ ],
+ "fecha": "2026-12-16T22:48:12-03:00",
+ "importancia": 7,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Recapturan a otro de los menores que se fugaron en Pablo Nogués: por qué estaban detenidos",
+   "link": "https://www.clarin.com/policiales/sigue-busqueda-menores-fugaron-pablo-nogues-detenidos_0_uW7w0r8NL6.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Indagarán por evasión y lesiones a cuatro de los 12 menores que se fugaron de un instituto de Pablo Nogués",
+   "link": "https://www.lanacion.com.ar/seguridad/indagan-por-evasion-y-lesiones-a-tres-de-los-12-menores-que-se-fugaron-de-un-instituto-de-pablo-nid16122026/"
+  },
+  {
+   "medio": "TN",
+   "titulo": "Motín en un instituto de menores de Pablo Nogués: recapturaron a otros dos internos y ahora son 7 los prófugos",
+   "link": "https://tn.com.ar/policiales/2026/12/15/motin-en-un-instituto-de-menores-de-pablo-nogues-hay-10-profugos/"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "Robos y tenencia ilegal de armas: qué causas tienen los siete menores que son buscados tras la fuga de Pablo Nogués",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/robos-y-tenencia-ilegal-de-armas-que-causas-tienen-los-siete-menores-que-son-buscados-tras-la-fuga-de-pablo-nogues/"
+  }
+ ],
+ "observaciones": [
+  {
+   "dato": "Un total de 11 menores se fugaron el martes por la tarde del Centro de Recepción y Ubicación (CREU) de Pablo Nogués, en Malvinas Argentinas, provincia de Buenos Aires, según informó Clarín.",
+   "problema": "En las fuentes se menciona que la Justicia consigna 12 menores fugados pero fuentes policiales hablan de 11; sin embargo, el número 11 también aparece como cifra válida.",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "Dos trabajadoras fueron tomadas como rehenes y amenazadas con armas blancas que los menores tenían.",
+   "problema": "Las fuentes mencionan a dos trabajadoras y que 2 asistentes sociales fueron heridas y amenazadas con armas caseras (puntillas y facas), pero solo una fue descrita como embarazada, y una no está claro si fue amenazada o ambas.",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "Los menores provocaron un incendio con colchones para ocultar la apertura de una reja por donde escaparon.",
+   "problema": "Las fuentes detallan que los menores prendieron fuego colchones para ocultar la fuga y forzaron hierros o barrotes de la reja que fue violentada.",
+   "gravedad": "sin problema"
+  },
+  {
+   "dato": "Tras la fuga, la Policía bonaerense desplegó un operativo que permitió recapturar a cuatro de los adolescentes, que tienen entre 16 y 17 años y cuentan con antecedentes por robos agravados y tentativa de homicidio.",
+   "problema": "Las fuentes coinciden en que cuatro fueron recapturados, con edades entre 16 y 17 años, y que tienen antecedentes por robos agravados y tentativa de homicidio.",
+   "gravedad": "sin problema"
+  },
+  {
+   "dato": "Cuatro de los capturados serán indagados por cargos que incluyen evasión, lesiones leves y privación ilegal de la libertad.",
+   "problema": "Las fuentes indican que cuatro serán indagados por evasión, lesiones leves, privación ilegal de la libertad, incendio agravado y robos, además de la fuga.",
+   "gravedad": "sin problema"
+  },
+  {
+   "dato": "Aún permanecen prófugos siete menores, algunos imputados por robos con armas, tenencia ilegal y otras causas penales.",
+   "problema": "Las fuentes coinciden en que quedan siete prófugos con causas por robos agravados, tenencia ilegal de armas y otras causas.",
+   "gravedad": "sin problema"
+  },
+  {
+   "dato": "Las investigaciones están a cargo de la Fiscalía de Responsabilidad Penal Juvenil de San Martín y continúan operativos para hallar a los restantes.",
+   "problema": "Las fuentes mencionan que la Fiscalía de San Martín está a cargo y los operativos están en curso.",
+   "gravedad": "sin problema"
+  },
+  {
+   "dato": "El centro de menores, el más importante de la provincia con 96 plazas y ubicado en Grand Bourg, ha registrado incidentes previos, incluida la muerte de un interno en 2020 y la apertura y cierre en años recientes.",
+   "problema": "Las fuentes reportan 96 plazas, el centro ubicado en Grand Bourg, y hechos previos como la muerte de un interno en 2020 y cierres y reaperturas.",
+   "gravedad": "sin problema"
+  },
+  {
+   "dato": "Actualmente depende del Organismo Provincial de Niñez y Adolescencia de Buenos Aires.",
+   "problema": "Las fuentes indican que el centro depende del Organismo Provincial de Niñez y Adolescencia bajo el Ministerio de Desarrollo de la Comunidad.",
+   "gravedad": "sin problema"
+  },
+  {
+   "dato": "El motín comenzó con gritos, lanzamiento de objetos y alteración del orden, facilitando la fuga tras violentar las rejas.",
+   "problema": "Las fuentes describen esta secuencia de hechos como parte del escape y alteración del orden.",
+   "gravedad": "sin problema"
+  },
+  {
+   "dato": "Una de las asistentes sociales embarazadas fue amenazada con armas caseras, causando heridas leves y daño psicológico.",
+   "problema": "Sólo una asistente social está reportada como embarazada; ambas sufrieron heridas leves y daño psicológico, según fuentes.",
+   "gravedad": "sin problema"
+  },
+  {
+   "dato": "Los prófugos utilizaban armas blancas improvisadas como puntas y facas, y algunos tenían cargos por hechos cometidos en banda y con el uso de armas.",
+   "problema": "Las fuentes mencionan armas caseras tipo puntas, facas y causas por robos en banda y con armas.",
+   "gravedad": "sin problema"
+  },
+  {
+   "dato": "El gobierno bonaerense informó sobre las medidas adoptadas y que el orden fue restablecido el mismo día de la fuga.",
+   "problema": "Las fuentes oficiales confirmaron que el orden se restableció el día de la fuga y los jóvenes son intensamente buscados.",
+   "gravedad": "sin problema"
+  }
+ ],
+ "copias": [],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1718592168437-8382e5b97736?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8MXx8cG9saWNlJTIwb3BlcmF0aW9uJTIwbmlnaHR8ZW58MXwwfHx8MTc5NzQ3MjEyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Martin Podsiad / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/police-cars-on-dark-residential-street-wrdtA9lew9E"
+ }
+}
