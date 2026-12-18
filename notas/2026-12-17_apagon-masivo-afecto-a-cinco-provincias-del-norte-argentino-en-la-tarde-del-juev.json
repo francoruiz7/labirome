@@ -1,0 +1,35 @@
+{
+ "slug": "apagon-masivo-afecto-a-cinco-provincias-del-norte-argentino-en-la-tarde-del-juev",
+ "titulo": "Apagón masivo afectó a cinco provincias del norte argentino en la tarde del jueves",
+ "bajada": "Una falla en estaciones transformadoras de alta tensión operadas por Transener dejó sin luz a Tucumán, Salta, Jujuy, Santiago del Estero y Catamarca desde las 14.47 horas.",
+ "cuerpo": [
+  "Un apagón masivo dejó sin suministro eléctrico a cinco provincias del norte argentino este jueves por una falla en el sistema de transporte de energía de alta tensión. El corte comenzó a las 14.47, cuando se desconectaron simultáneamente los transformadores de las estaciones El Bracho y San Juancito en Tucumán y Jujuy, y Santiago en Santiago del Estero, todas operadas por Transener, la empresa encargada del transporte eléctrico regional.",
+  "El desperfecto ocasionó la pérdida de aproximadamente 1.685 megavatios en la red y un desplome del consumo eléctrico superior al 75% en la región del Noroeste Argentino (NOA). Las provincias afectadas fueron Tucumán, Salta, Jujuy, Santiago del Estero y Catamarca. En Tucumán, donde las temperaturas superaban los 37 grados, el servicio comenzó a restablecerse a las 15.25 en algunas zonas, mientras que el resto de las provincias también reportó interrupciones del suministro principalmente en zonas urbanas. Hasta la tarde, el retorno total de la energía estaba en proceso, sin un horario oficial para su completa normalización."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "apagón",
+  "noroeste argentino",
+  "energía eléctrica"
+ ],
+ "fecha": "2026-12-17T21:34:10-03:00",
+ "importancia": 7,
+ "fuentes": [
+  {
+   "medio": "Perfil",
+   "titulo": "Apagón masivo en el norte argentino: cinco provincias se quedaron sin luz por una falla en el sistema eléctrico",
+   "link": "https://www.perfil.com/sociedad/apagon-masivo-en-el-norte-argentino-cinco-provincias-se-quedaron-sin-luz-por-una-falla-en-el-sistema-electrico-aYoNF8T2QIZR"
+  },
+  {
+   "medio": "Clarín",
+   "titulo": "Masivo apagón en el Noroeste: cinco provincias se quedaron sin luz por una falla en alta tensión",
+   "link": "https://www.clarin.com/sociedad/masivo-apagon-noroeste-provincias-quedaron-luz-falla-alta-tension_0_6kxfuYDSnv.html"
+  }
+ ],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1509390221805-d1c887a72a00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8Mnx8cG93ZXIlMjBzdWJzdGF0aW9ufGVufDF8MHx8fDE3OTc1NTQwNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "American Public Power Association / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/electrical-insulators-on-power-transformer-dR3Fb6dBEc0"
+ }
+}
