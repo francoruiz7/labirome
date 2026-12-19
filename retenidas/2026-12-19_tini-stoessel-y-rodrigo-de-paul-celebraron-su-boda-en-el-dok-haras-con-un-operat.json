@@ -1,0 +1,92 @@
+{
+ "slug": "tini-stoessel-y-rodrigo-de-paul-celebraron-su-boda-en-el-dok-haras-con-un-operat",
+ "titulo": "Tini Stoessel y Rodrigo De Paul celebraron su boda en El Dok Haras con un operativo de máxima seguridad",
+ "bajada": "El casamiento simbólico contó con alrededor de 300 invitados y medidas estrictas para preservar la intimidad de la celebración.",
+ "cuerpo": [
+  "Este sábado, la cantante Tini Stoessel y el jugador de fútbol Rodrigo De Paul contrajeron matrimonio en El Dok Haras, situado en Exaltación de la Cruz, provincia de Buenos Aires. La ceremonia simbólica reunió a unas 60 personas y posteriormente se llevó a cabo una celebración con cerca de 300 invitados.",
+  "Las medidas para proteger la privacidad del evento fueron estrictas: se instalaron inhibidores de drones, se prohibió el uso de celulares dentro de la fiesta para los invitados y el personal tuvo que firmar acuerdos de confidencialidad. Un operativo policial montado a 1,5 kilómetros del predio impidió la entrada a la prensa y se desplegaron vallas de seguridad. Entre los invitados destacados estuvo Lionel Messi, que llegó escoltado en vehículo personal, y figuras internacionales confirmadas como Shakira y Chris Martin. Durante la ceremonia se vivió un momento especial con un espectáculo de parapentes a motor con la bandera argentina y hubo ensayos previos de un show de drones."
+ ],
+ "seccion": "Espectáculos",
+ "etiquetas": [
+  "Tini Stoessel",
+  "Rodrigo De Paul"
+ ],
+ "fecha": "2026-12-19T20:53:02-03:00",
+ "importancia": 10,
+ "fuentes": [
+  {
+   "medio": "La Nación",
+   "titulo": "El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y las perlitas de la boda, minuto a minuto",
+   "link": "https://www.lanacion.com.ar/espectaculos/el-casamiento-de-tini-y-rodrigo-de-paul-en-vivo-invitados-las-mejores-fotos-y-las-perlitas-de-la-nid19122026/"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "La boda de Tini Stoessel y Rodrigo De Paul, en vivo: se filtró la primera imagen de la ambientación",
+   "link": "https://www.infobae.com/teleshow/2026/12/19/la-boda-de-tini-stoessel-y-rodrigo-de-paul-en-vivo-la-llegada-de-los-famosos/"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "Los mejores looks del casamiento de Tini Stoessel y Rodrigo De Paul: de Cande Vetrano y Jimena Barón a Ángela Torres",
+   "link": "https://www.perfil.com/entretenimiento/los-mejores-looks-del-casamiento-de-tini-stoessel-y-rodrigo-de-paul-de-cande-vetrano-y-jimena-baron-a-angela-torres-aAg6A0N8KTuh"
+  },
+  {
+   "medio": "TN",
+   "titulo": "Parapentes a motor con la bandera argentina: el llamativo despliegue en la boda de Tini Stoessel y Rodrigo De Paul",
+   "link": "https://tn.com.ar/show/famosos/2026/12/19/parapentes-a-motor-con-la-bandera-argentina-el-llamativo-despliegue-en-la-boda-de-tini-stoessel-y-rodrigo-de-paul/"
+  }
+ ],
+ "observaciones": [
+  {
+   "dato": "ceremonia simbólica contó con unas 60 personas y luego fiesta con alrededor de 300 invitados",
+   "problema": "la cantidad exacta de personas en la ceremonia es reportada como entre 50 y 65 en Fuente 1 y como 60 en Fuente 4, fiesta con 300 invitados está confirmado",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "se instalaron inhibidores de drones",
+   "problema": "confirmado por Fuente 1",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "prohibió el uso de celulares dentro de la fiesta para los invitados",
+   "problema": "confirmado en Fuente 4",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "personal tuvo que firmar acuerdos de confidencialidad",
+   "problema": "confirmado en Fuente 4",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "operativo policial montado a 1,5 kilómetros del predio impidió entrada a la prensa y se desplegaron vallas",
+   "problema": "confirmado por Fuente 2 y 4",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "invitados destacados: Lionel Messi, que llegó escoltado en vehículo personal",
+   "problema": "confirmado en Fuente 1 y 2, escolta con policía y motociclistas según Fuente 2",
+   "gravedad": "menor (detalle de escolta ajustado)"
+  },
+  {
+   "dato": "figuras internacionales confirmadas como Shakira y Chris Martin",
+   "problema": "mencionados en Fuente 1 como en lista de invitados, aunque presencia específica no detallada",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "momento especial con espectáculo de parapentes a motor con la bandera argentina",
+   "problema": "confirmado en Fuente 4",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "hubo ensayos previos de un show de drones",
+   "problema": "confirmado en Fuente 4",
+   "gravedad": "ninguno"
+  }
+ ],
+ "copias": [],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1760228604788-db8a36d5c1a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8MXx8d2VkZGluZyUyMHNlY3VyaXR5JTIwc2V0dXB8ZW58MXwwfHx8MTc5NzcyNDQwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Avesta / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/security-guard-watches-over-a-gathering-under-a-tent-YQ9aFeawqeo"
+ }
+}
