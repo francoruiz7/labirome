@@ -1,0 +1,40 @@
+{
+ "slug": "choque-entre-colectivo-y-camion-en-recoleta-dejo-17-heridos",
+ "titulo": "Choque entre colectivo y camión en Recoleta dejó 17 heridos",
+ "bajada": "El accidente ocurrió en la esquina de Santa Fe y Paraná; 15 personas fueron trasladadas a distintos hospitales porteños.",
+ "cuerpo": [
+  "Este sábado por la mañana se registró un violento accidente entre un colectivo de la línea 102 y un camión de carga en la intersección de las avenidas Santa Fe y Paraná, en el barrio porteño de Recoleta. Tras el impacto, 17 personas resultaron heridas, y 15 de ellas fueron trasladadas a centros de salud, según reportaron distintos medios locales.",
+  "El colectivo se desplazaba por la calle Paraná, y el camión circulaba por avenida Santa Fe con rumbo hacia avenida 9 de Julio. Por causas bajo investigación, ambos vehículos chocaron cerca de las 8:40. El frente del colectivo quedó completamente destrozado y también sufrió daños en la trompa, mientras que la puerta del camión resultó impactada. El SAME movilizó 11 ambulancias para atender a los lesionados, que fueron derivados a los hospitales Ramos Mejía, Rivadavia, Durand y Fernández. La mayoría de las heridas fueron contusiones y traumatismos, sin que haya casos graves confirmados por el momento. La policía realiza peritajes para establecer responsabilidades y aguarda que las imágenes de las cámaras de seguridad ayuden a esclarecer si alguno de los conductores cruzó en rojo o cometió alguna maniobra incorrecta."
+ ],
+ "seccion": "Policiales",
+ "etiquetas": [
+  "choque",
+  "Recoleta",
+  "SAME"
+ ],
+ "fecha": "2026-12-19T12:56:02-03:00",
+ "importancia": 7,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Barrio Norte: hay 17 heridos por un violento choque entre un colectivo y un camión",
+   "link": "https://www.clarin.com/sociedad/barrio-norte-17-heridos-violento-choque-colectivo-camion_0_eidXb9gJMO.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Fuerte choque entre un camión y un colectivo en Recoleta: al menos 17 heridos",
+   "link": "https://www.lanacion.com.ar/sociedad/fuerte-choque-entre-un-camion-y-un-colectivo-en-recoleta-al-menos-17-heridos-nid19122026/"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "Impactante choque entre un colectivo y un camión en el barrio de Recoleta: al menos 15 heridos y un amplio operativo del SAME",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/19/impactante-choque-entre-un-colectivo-y-un-camion-en-el-barrio-de-recoleta-al-menos-15-heridos-y-un-amplio-operativo-del-same/"
+  }
+ ],
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Buenos_Aires_-_Piedra_fundamental_en_Palacio_de_Justicia_%281904%29.jpg/1280px-Buenos_Aires_-_Piedra_fundamental_en_Palacio_de_Justicia_%281904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Archivo General de la Nación Argentina / Wikimedia Commons",
+  "licencia": "Public domain",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Piedra_fundamental_en_Palacio_de_Justicia_(1904).jpg"
+ }
+}
