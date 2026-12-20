@@ -1,0 +1,34 @@
+{
+ "slug": "alerta-por-tormentas-y-calor-extremo-en-varias-provincias-argentinas-por-fenomen",
+ "titulo": "Alerta por tormentas y calor extremo en varias provincias argentinas por fenómeno Súper Niño",
+ "bajada": "El Servicio Meteorológico emitió alertas amarillas para distintas regiones, mientras en Formosa la crecida del río Paraguay obliga a cerrar un paso fronterizo.",
+ "cuerpo": [
+  "El Servicio Meteorológico Nacional (SMN) informó este domingo 20 de diciembre sobre alertas amarillas que afectan varias provincias argentinas, debido a tormentas y calor extremo ligados al fenómeno meteorológico conocido como Súper Niño. El organismo advirtió sobre lluvias intensas, granizo, ráfagas de viento de hasta 90 kilómetros por hora y actividad eléctrica frecuente, especialmente en Buenos Aires, Chaco, Corrientes, Formosa, La Pampa y Misiones.",
+  "Además del saldo climático adverso, en Formosa se añadió una situación crítica por la crecida del río Paraguay, que obligó a cerrar el paso fronterizo Puerto Formosa–Puerto Alberdi, según indicaron fuentes oficiales. En esa provincia también se reportaron fuertes lluvias con puntales de más de 100 milímetros en pocas horas, que agravaron las inundaciones especialmente en ciudades como Clorinda. Frente a estos eventos, el SMN recomendó medidas de precaución para evitar riesgos, incluyendo no salir durante las tormentas, limpiar desagües y buscar refugio seguro."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "clima",
+  "alerta meteorológica"
+ ],
+ "fecha": "2026-12-20T13:10:17-03:00",
+ "importancia": 7,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Súper Niño en Argentina, EN VIVO: en el fin de semana previo a Navidad, hay alerta por tormentas en la Costa Atlántica",
+   "link": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-fin-semana-previo-navidad-alerta-tormentas-costa-atlantica_0_h1LTKxDBSY.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Hay alerta amarilla por tormentas y calor extremo para este domingo 20 de diciembre: las provincias afectadas",
+   "link": "https://www.lanacion.com.ar/sociedad/hay-alertas-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-20-de-diciembre-las-provincias-nid20122026/"
+  }
+ ],
+ "imagen": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Paso_internacional_Lamadrid_Provincia_de_Formosa_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Chipaguasustudios / Wikimedia Commons",
+  "licencia": "CC0",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Paso_internacional_Lamadrid_Provincia_de_Formosa_Argentina.jpg"
+ }
+}
