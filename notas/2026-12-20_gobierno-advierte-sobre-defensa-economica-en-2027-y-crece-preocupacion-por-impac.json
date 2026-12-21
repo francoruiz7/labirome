@@ -1,0 +1,48 @@
+{
+ "slug": "gobierno-advierte-sobre-defensa-economica-en-2027-y-crece-preocupacion-por-impac",
+ "titulo": "Gobierno advierte sobre defensa económica en 2027 y crece preocupación por impacto de medidas europeas y desafíos inflacionarios",
+ "bajada": "Ministro Caputo destacó respaldo financiero para enfrentar posibles presiones cambiarias, mientras productores alertan por nuevas exigencias europeas que afectarían exportaciones y expertos advierten que la inflación y el año electoral podrían afectar la estabilidad.",
+ "cuerpo": [
+  "El ministro de Economía, Luis Caputo, aseguró que el Banco Central está preparado para defender la economía ante eventuales ataques cambiarios en 2027, en un contexto electoral. Según informó Infobae, el funcionario destacó que Argentina cuenta con más de 65.000 millones de dólares disponibles entre reservas, swaps y fondos de inversión, incluidos un swap por 20.000 millones con Estados Unidos y desembolsos programados del Banco Central de China, lo que demuestra un blindaje financiero para el próximo año.",
+  "En este marco, Caputo descartó que el Gobierno implemente políticas económicas desastrosas en el año electoral, a diferencia de gestiones anteriores, y subrayó que se mantendrán medidas para asegurar estabilidad pese a la percepción negativa del mercado. También reconoció que el contexto global cambiante ha alterado las previsiones optimistas realizadas en abril sobre el crecimiento de la Argentina.",
+  "Por otro lado, la industria exportadora argentina expresó preocupación por un borrador de la Comisión Europea que endurece los requisitos para la certificación de sostenibilidad de biocombustibles. De acuerdo con La Nación, las nuevas exigencias podrían dejar fuera del mercado europeo producciones como carinata, colza y camelina, afectando especialmente a zonas agrícolas ubicadas al norte del paralelo 40° sur. Además, el proyecto implica mayores controles para el biodiésel de soja. La iniciativa, que podría entrar en vigor en 2028, busca evitar impactos ambientales como el cambio indirecto en el uso del suelo y asegurar la sustentabilidad.",
+  "En cuanto a la inflación, Ámbito informó que si bien en noviembre hubo una desaceleración con el índice de precios al consumidor subiendo 1,5%, factores como las subas en servicios públicos y el año electoral pueden poner un límite a la baja de precios en 2027. Los servicios, especialmente, mostraron resistencia al descenso, acumulando fuertes aumentos en los últimos años. Los alimentos, por su parte, aportaron a la desaceleración gracias a la baja en productos como verduras y una mayor disponibilidad de carne, aunque analistas advierten que la situación podría cambiar el próximo año por restricciones en la oferta.",
+  "En conjunto, estas variables económicas y políticas configuran un panorama complejo para 2027, donde el Gobierno se prepara para sostener la estabilidad financiera mientras el sector productivo enfrenta desafíos externos y la inflación mantiene presiones."
+ ],
+ "seccion": "Política",
+ "etiquetas": [
+  "Economía",
+  "Inflación",
+  "Biocombustibles"
+ ],
+ "fecha": "2026-12-20T21:24:35-03:00",
+ "importancia": 8,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Las otras PASO que pueden ser claves y el contraste económico que más preocupa",
+   "link": "https://www.clarin.com/opinion/paso-pueden-claves-contraste-economico-preocupa_0_7AcrWsEA49.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Millones de dólares en riesgo: una iniciativa en Europa sobre biocombustibles dejaría a la Argentina afuera de ese mercado",
+   "link": "https://www.lanacion.com.ar/economia/campo/millones-de-dolares-en-riesgo-una-iniciativa-en-europa-sobre-biocombustibles-dejaria-a-la-argentina-nid20122026/"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "Caputo advirtió que \"el Banco Central se va a defender si lo atacan\" y detalló el blindaje financiero para 2027",
+   "link": "https://www.infobae.com/economia/2026/12/21/caputo-advirtio-que-el-banco-central-se-va-a-defender-si-lo-atacan-y-detallo-el-blindaje-financiero-para-2027/"
+  },
+  {
+   "medio": "Ámbito",
+   "titulo": "La inflación desacelera, pero los servicios y el año electoral amenazan con ponerle un piso en 2027",
+   "link": "https://www.ambito.com/economia/la-inflacion-desacelera-pero-los-servicios-y-el-ano-electoral-amenazan-ponerle-un-piso-2027-n6357849"
+  }
+ ],
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Banco_Central_de_la_Rep%C3%BAblica_Argentina_en_2016.jpg/1280px-Banco_Central_de_la_Rep%C3%BAblica_Argentina_en_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Casa Rosada / Wikimedia Commons",
+  "licencia": "CC BY 2.5 ar",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Banco_Central_de_la_Rep%C3%BAblica_Argentina_en_2016.jpg"
+ }
+}
