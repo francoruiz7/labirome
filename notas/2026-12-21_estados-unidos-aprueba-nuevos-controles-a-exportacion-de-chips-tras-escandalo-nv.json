@@ -1,0 +1,40 @@
+{
+ "slug": "estados-unidos-aprueba-nuevos-controles-a-exportacion-de-chips-tras-escandalo-nv",
+ "titulo": "Estados Unidos aprueba nuevos controles a exportación de chips tras escándalo Nvidia",
+ "bajada": "El Congreso estadounidense busca restringir ventas de chips de inteligencia artificial a China y otros países, mientras Beijing amenaza con represalias.",
+ "cuerpo": [
+  "La Cámara de Representantes de Estados Unidos aprobó un paquete de leyes para reforzar el control sobre la exportación de chips de inteligencia artificial (IA), tras el escándalo que involucró a la empresa Nvidia y su CEO Jensen Huang. La legislación, que incluye una norma para supervisar la IA, la ley que regula la seguridad de los chips y la Ley MATCH, prohíbe la venta de los chips más avanzados a países considerados rivales como China, Irán, Cuba y Corea del Norte, e impone controles sobre la venta de equipos para fabricar chips en estas naciones, según informó Infobae.",
+  "La medida surge en un contexto de creciente tensión tecnológica entre Estados Unidos y China, exacerbado por denuncias de envíos irregulares de tecnología a Pekín a través de intermediarios vinculados a Nvidia. Además, según publicó La Nación, la empresa californiana intensificó su campaña de lobby en Washington para flexibilizar estas restricciones, presionando a funcionarios y contratando firmas para defender sus intereses. Por su parte, el gobierno chino respondió advirtiendo que adoptará \"medidas contundentes\" para proteger sus intereses, en rechazo a las nuevas leyes aprobadas por el Senado estadounidense que aún deben ratificar la Cámara Baja, según informó Ámbito."
+ ],
+ "seccion": "Política",
+ "etiquetas": [
+  "Estados Unidos",
+  "Nvidia",
+  "China"
+ ],
+ "fecha": "2026-12-21T23:40:57-03:00",
+ "importancia": 6,
+ "fuentes": [
+  {
+   "medio": "Infobae",
+   "titulo": "Congreso de EEUU aprueba nuevos controles a la exportación de chips tras el caso Nvidia",
+   "link": "https://www.infobae.com/america/agencias/2026/12/22/congreso-de-eeuu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-caso-nvidia/"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "La campaña de lobby de Nvidia para flexibilizar los controles de exportaciones de microchips a China",
+   "link": "https://www.lanacion.com.ar/el-mundo/la-campana-de-lobby-de-nvidia-para-flexibilizar-los-controles-de-exportaciones-de-microchips-a-china-nid21122026/"
+  },
+  {
+   "medio": "Ámbito",
+   "titulo": "China advierte que tomará \"medidas contundentes\" en respuesta a los límites de EEUU a las exportaciones de chips",
+   "link": "https://www.ambito.com/mundo/china-advierte-que-tomara-medidas-contundentes-respuesta-los-limites-eeuu-las-exportaciones-chips-n6358195"
+  }
+ ],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1675602488512-bdd631490fcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8Mnx8Y29tcHV0ZXIlMjBjaGlwJTIwY2xvc2V1cHxlbnwxfDB8fHwxNzk3OTA3MjYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Bermix Studio / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/a-close-up-of-a-computer-chip-on-a-printed-circuit-board-tTurhPw9bwQ"
+ }
+}
