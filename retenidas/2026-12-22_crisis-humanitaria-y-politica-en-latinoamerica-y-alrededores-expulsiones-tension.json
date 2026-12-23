@@ -1,0 +1,73 @@
+{
+ "slug": "crisis-humanitaria-y-politica-en-latinoamerica-y-alrededores-expulsiones-tension",
+ "titulo": "Crisis humanitaria y política en Latinoamérica y alrededores: expulsiones, tensiones y desastres naturales",
+ "bajada": "Latinoamericanos expulsados por Estados Unidos a África denuncian condiciones precarias; la OEA avanza en gestiones diplomáticas contra Nicaragua; y las lluvias de El Niño dejan más de 110 muertos en Paraguay, Ecuador y Perú.",
+ "cuerpo": [
+  "Centenares de latinoamericanos, sobre todo provenientes de Cuba y Venezuela, fueron expulsados por Estados Unidos a países africanos como la República Centroafricana, según aclararon fuentes de AFP citadas por Clarín. Quienes fueron deportados relatan condiciones precarias, falta de servicios elementales y sensación de abandono en su lugar de destino. Esta situación responde a un acuerdo entre Estados Unidos y diversos países africanos que aceptan recibir a los expulsados a cambio de ayuda financiera y ante la posibilidad de enfrentar restricciones en visados. La presencia de estas personas genera temor y rechazo en la población local, mientras los deportados denuncian expulsiones violentas y la confiscación de sus documentos personales.",
+  "Por otro lado, la Organización de los Estados Americanos (OEA) continúa con el seguimiento de la situación política y social en Nicaragua, según un informe de avances publicado por Infobae. Un grupo ministerial integrado por nueve países, entre los que se encuentran argentina, brasil, canadá, chile, colombia, costa rica, estados unidos, paraguay y perú, está preparando una serie de recomendaciones diplomáticas y legales que presentará el próximo 15 de enero de 2027. Asimismo, están previstas visitas diplomáticas y consultas con la sociedad civil, organizaciones opositoras y exiliados nicaragüenses para tratar temas relacionados con los derechos humanos y el estado de derecho, con el objetivo de encontrar soluciones sin recurrir a la violencia."
+ ],
+ "seccion": "Internacional",
+ "etiquetas": [
+  "expulsiones migratorias",
+  "crisis política Nicaragua",
+  "inundaciones El Niño"
+ ],
+ "fecha": "2026-12-22T22:24:32-03:00",
+ "importancia": 8,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "\"Tengo mucho miedo\": la pesadilla de los latinoamericanos expulsados por Donald Trump y enviados a África",
+   "link": "https://www.clarin.com/mundo/miedo-pesadilla-latinoamericanos-expulsados-donald-trump-enviados-africa_0_aFhYRTbVBl.html"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "Nueve países de la OEA contra el régimen de Nicaragua: visitas diplomáticas, consultas con exiliados y un plazo hasta enero de 2027",
+   "link": "https://www.infobae.com/nicaragua/2026/12/23/nueve-paises-de-la-oea-contra-el-regimen-de-nicaragua-visitas-diplomaticas-consultas-con-exiliados-y-un-plazo-hasta-enero-de-2027/"
+  },
+  {
+   "medio": "Ámbito",
+   "titulo": "Inundaciones en Sudamérica: más de 110 muertos en Paraguay, Ecuador y Perú por las lluvias de El Niño",
+   "link": "https://www.ambito.com/mundo/inundaciones-paraguay-y-ecuador-mas-110-muertos-y-miles-damnificados-el-impacto-el-nino-n6358694"
+  }
+ ],
+ "observaciones": [
+  {
+   "dato": "Centenares de latinoamericanos, principalmente de Cuba y Venezuela, fueron expulsados por Estados Unidos a países africanos como República Centroafricana",
+   "problema": "El material solo menciona principalmente cubanos, con algunos latinoamericanos de otros países, pero no destaca a venezolanos como grupo principal en las expulsiones a África",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "ayer 15 de enero de 2027 como fecha de presentación de recomendaciones del grupo ministerial de la OEA",
+   "problema": "El material confirma la fecha del 15 de enero de 2027 para presentación del paquete de recomendaciones diplomáticas por el grupo ministerial",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "el grupo ministerial está integrado por nueve países: Argentina, Brasil, Canadá, Chile, Colombia, Costa Rica, Estados Unidos, Paraguay y Perú",
+   "problema": "El material confirma exactamente esos nueve países como integrantes del grupo ministerial de la OEA",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "las lluvias de El Niño dejan más de 110 muertos en Paraguay, Ecuador y Perú",
+   "problema": "El material reporta 113 muertos y 300 mil damnificados en Paraguay y Ecuador, más 23 muertos en Perú; sumando más de 110 muertos en total en los tres países",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "el gobierno paraguayo declaró emergencia nacional y puso en marcha operativos de asistencia",
+   "problema": "El material confirma que Paraguay declaró emergencia nacional y activó operativos",
+   "gravedad": "ninguno"
+  }
+ ],
+ "copias": [
+  {
+   "medio": "Infobae",
+   "fragmento": "argentina brasil canadá chile colombia costa rica estados unidos paraguay y perú…"
+  }
+ ],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1741110539426-fce3268c3c0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8NHx8dXJiYW4lMjBmbG9vZCUyMHdhdGVyc3xlbnwxfDB8fHwxNzk3OTg5MTA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Iqro Rinaldi / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/flooding-submerges-houses-people-gather-to-seek-shelter-L0MwD0NcZEk"
+ }
+}
