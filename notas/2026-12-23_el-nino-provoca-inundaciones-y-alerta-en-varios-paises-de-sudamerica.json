@@ -1,0 +1,44 @@
+{
+ "slug": "el-nino-provoca-inundaciones-y-alerta-en-varios-paises-de-sudamerica",
+ "titulo": "El Niño provoca inundaciones y alerta en varios países de Sudamérica",
+ "bajada": "Paraguay declaró catástrofe climática y Bolivia enfrenta víctimas y mineros atrapados tras intensas lluvias vinculadas a El Niño.",
+ "cuerpo": [
+  "El fenómeno climático El Niño está generando graves consecuencias en Sudamérica, con inundaciones que afectan a miles de familias y causan además muertes y evacuaciones. Paraguay declaró estado de catástrofe climática por 120 días ante el avance récord de las aguas del río Paraguay, que ya afectó a unas 41.900 familias y dejó al menos 26 muertos. El presidente Pedro Alliana anunció que las Fuerzas Armadas estarán abocadas a las evacuaciones, rescates y asistencia a los damnificados.",
+  "En Bolivia, las lluvias intensas relacionadas con El Niño provocaron inundaciones letales, con al menos siete muertos y unos 34 mineros atrapados en la mina de oro en Mapiri, al norte de La Paz. Las autoridades movilizaron equipos de emergencia y maquinaria pesada para el rescate y asistencia a las familias damnificadas, que suman entre 400 y 900, mientras se estima que hay alrededor de 60 personas desaparecidas. Por su parte, un especialista en Ciencias Ambientales explicó que el fenómeno llevará a condiciones nubosas persistentes en la región central de Argentina, lo que retrasa el aumento de las temperaturas y apuntó que el pico del fenómeno será en diciembre, aunque sus efectos podrían extenderse durante los primeros meses de 2027."
+ ],
+ "seccion": "Internacional",
+ "etiquetas": [
+  "El Niño",
+  "Inundaciones"
+ ],
+ "fecha": "2026-12-23T14:56:49-03:00",
+ "importancia": 8,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Paraguay declaró la catástrofe climática por El Niño: el agua llegó hasta la puerta de la Casa de Gobierno en Asunción",
+   "link": "https://www.clarin.com/mundo/paraguay-declaro-catastrofe-climatica-nino-agua-llego-puerta-casa-gobierno-asuncion_0_CZQerdK09m.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "“El pico va a ser en diciembre”: Inti Bonomo, experto en Ciencias Ambientales, sobre el impacto del Súper Niño",
+   "link": "https://www.lanacion.com.ar/sociedad/el-pico-va-a-ser-en-diciembre-inti-bonomo-experto-en-ciencias-ambientales-sobre-el-impacto-del-super-nid23122026/"
+  },
+  {
+   "medio": "Ámbito",
+   "titulo": "Inundaciones por El Niño dejaron al menos siete muertos y 34 mineros atrapados en Bolivia",
+   "link": "https://www.ambito.com/mundo/inundaciones-el-fenomeno-el-nino-dejaron-al-menos-siete-muertos-y-34-mineros-atrapados-bolivia-n6359015"
+  },
+  {
+   "medio": "TN",
+   "titulo": "Ecuador bajo el agua",
+   "link": "https://tn.com.ar/videos/internacional/2026/12/23/ecuador-bajo-el-agua/"
+  }
+ ],
+ "imagen": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Personal_militar_asistiendo_a_pobladores_de_Fort%C3%ADn_Cabo_Antoliano_Cano_Chaco_Paraguay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Chipaguasustudios / Wikimedia Commons",
+  "licencia": "CC BY-SA 4.0",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Personal_militar_asistiendo_a_pobladores_de_Fort%C3%ADn_Cabo_Antoliano_Cano_Chaco_Paraguay.jpg"
+ }
+}
