@@ -1,0 +1,118 @@
+{
+ "slug": "desbaratan-banda-narco-con-ex-policia-y-ex-jefe-comunal-tras-tiroteo-en-peaje-de",
+ "titulo": "Desbaratan banda narco con ex policía y ex jefe comunal tras tiroteo en peaje de Ruta 8",
+ "bajada": "Un operativo en el peaje Solís, San Andrés de Giles, terminó con cinco detenidos y el secuestro de más de 840 kilos de cocaína vinculados a una organización que operaba en varias provincias.",
+ "cuerpo": [
+  "Un violento operativo antidrogas culminó con un tiroteo en el peaje Solís, ubicado en la Ruta Nacional 8 cerca de San Andrés de Giles, y permitió la detención de cinco personas, entre ellas un ex policía santafesino y un ex jefe comunal, vinculados a una banda narco que también incluía a miembros que vivían en Misiones y que transportaba cocaína por distintas regiones de Argentina.",
+  "El operativo, resultado de varios meses de investigación con la participación de la Policía de Investigaciones (PDI) de Santa Fe, la Procuraduría de Narcocriminalidad (PROCUNAR), la Fiscalía Federal de Santa Fe y una brigada de Gendarmería Nacional, se centró en una organización señalada por traficar cocaína procedente de Bolivia, que era trasladada en avionetas aterrizando en campos de Santiago del Estero y Santa Fe. La acción se ejecutó tras la vigilancia de movimientos sospechosos y el análisis de comunicaciones, con la finalidad de interceptar dos camionetas que llevaban aproximadamente 843 kilos de droga."
+ ],
+ "seccion": "Policiales",
+ "etiquetas": [
+  "narcotráfico",
+  "tiroteo",
+  "Ruta 8"
+ ],
+ "fecha": "2026-12-24T14:44:44-03:00",
+ "importancia": 8,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "La banda del peaje: un ex policía santafesino y un ex jefe comunal detrás de 842 kilos de cocaína y un tiroteo de película",
+   "link": "https://www.clarin.com/policiales/banda-peaje-ex-policia-santafesino-ex-jefe-comunal-detras-842-kilos-cocaina-tiroteo-pelicula_0_sFCcGd4NSV.html"
+  },
+  {
+   "medio": "TN",
+   "titulo": "Una banda narco, disparos en un peaje y hasta 800 kilos de cocaína: qué se sabe del tiroteo en la Ruta 8",
+   "link": "https://tn.com.ar/policiales/2026/12/24/una-banda-narco-disparos-en-un-peaje-y-hasta-800-kilos-de-cocaina-que-se-sabe-del-tiroteo-en-la-ruta-8/"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "Tiroteo entre gendarmes y narcos: la trama detrás del operativo en el peaje de San Andrés de Giles",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/24/tiroteo-entre-gendarmes-y-narcos-la-trama-detras-del-operativo-en-el-peaje-de-san-andres-de-giles/"
+  }
+ ],
+ "observaciones": [
+  {
+   "dato": "cinco detenidos",
+   "problema": "La fuente 1 menciona 11 detenidos en el tiroteo, mientras las fuentes 2 y 3 mencionan cinco detenidos; la nota destaca cinco detenidos sin mencionar los otros seis.",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "más de 840 kilos de cocaína",
+   "problema": "Las fuentes dan cifras similares pero ligeramente distintas: fuente 1 dice 842 kilos, fuente 3 especifica 842,789 kilos, la fuente 2 menciona \"entre 700 y 800 kilos\". La nota redondea a 'más de 840 kilos', sin precisión exacta.",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "ex policía santafesino",
+   "problema": "La nota menciona 'un ex policía santafesino' detenido; las fuentes confirman a Martín Luis Mansilla como policía desafectado o en disponibilidad, detenido en el operativo.",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "ex jefe comunal",
+   "problema": "La nota menciona un ex jefe comunal, Walter Adán Sola, detenido; las fuentes lo confirman, señalando que fue ex intendente de Villa Saralegui.",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "el operativo se montó después de monitorear movimientos sospechosos y analizar comunicaciones",
+   "problema": "Las fuentes mencionan monitoreos, seguimientos, escuchas telefónicas y análisis de comunicaciones antes del operativo.",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "la droga provenía de Bolivia y era transportada en avionetas que aterrizaban en campos de Santiago del Estero y Santa Fe",
+   "problema": "Las fuentes confirman que cocaína provenía de Bolivia y que avionetas aterrizaban en Santiago del Estero y Santa Fe para aprovisionarse.",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "enfrentamiento armado que duró varios minutos",
+   "problema": "Las fuentes describen un enfrentamiento con más de diez disparos pero no especifican duración exacta; la nota amplía con un detalle no especificado en fuentes.",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "durante la persecución, una camioneta embistió a un gendarme",
+   "problema": "Las fuentes 2 y 3 confirman que un gendarme fue embestido por un vehículo durante la fuga.",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "heridas leves a efectivos y sospechosos",
+   "problema": "Las fuentes confirman que efectivos y al menos uno de los sospechosos fueron trasladados con heridas leves.",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "ex policía Martín Luis Mansilla y ex intendente Walter Adán Sola estaban entre los detenidos",
+   "problema": "Confirmado en fuentes, con detalle que Mansilla estaba desafectado y Sola condenado previamente por agresión.",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "banda vinculada a Santa Fe, Santiago del Estero, Misiones y Corrientes",
+   "problema": "Las fuentes confirman vínculos con esas provincias y operaciones en varias de ellas.",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "destino final de la droga podría ser Europa",
+   "problema": "Fuentes indican que es una hipótesis manejada aunque no comprobada.",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "video del tiroteo viralizado",
+   "problema": "Confirmado en todas las fuentes la existencia y viralización del video grabado por un camionero.",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "imputados serán presentados ante la justicia bajo la pesquisa del juez federal Walter Rodríguez y los fiscales Roberto Salum y Matías Scilabra",
+   "problema": "Fuentes confirman la intervención del juez Walter Rodríguez y de los fiscales mencionados, incluyendo el día sábado 26 en fuente 1.",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "secuestro de aproximadamente 843 kilos de droga",
+   "problema": "Las fuentes usan diferentes cifras y precisiones que varían entre 700 y 843 kilos; la nota usa 843 que es dentro de ese rango pero no exacto en todas las fuentes.",
+   "gravedad": "menor"
+  }
+ ],
+ "copias": [],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1785227448273-c4bf3546f7c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8MXx8aGlnaHdheSUyMHRvbGwlMjBib290aHxlbnwxfDB8fHwxNzk4MTM0MzEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Adhitya Sibikumar / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/busy-toll-plaza-with-vehicles-and-a-motorcycle-zuuX3H2wzd4"
+ }
+}
