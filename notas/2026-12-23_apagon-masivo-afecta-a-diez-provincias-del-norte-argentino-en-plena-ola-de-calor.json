@@ -1,0 +1,47 @@
+{
+ "slug": "apagon-masivo-afecta-a-diez-provincias-del-norte-argentino-en-plena-ola-de-calor",
+ "titulo": "Apagón masivo afecta a diez provincias del norte argentino en plena ola de calor",
+ "bajada": "Un corte de luz dejó sin electricidad a millones de personas en el NOA y NEA durante temperaturas extremas, con al menos cuatro millones de afectados.",
+ "cuerpo": [
+  "Este miércoles se produjo un apagón masivo que afectó a diez provincias del norte argentino, principalmente en el Noroeste Argentino (NOA) y también en el Noreste (NEA), según informaron fuentes oficiales y medios locales. El corte se registró a partir de las 14:25 en una estación transformadora llamada El Bracho, operada por Transener, y dejó sin suministro a Salta, Jujuy, Tucumán, Catamarca, Santiago del Estero y La Rioja, además de cortes breves en Misiones, Corrientes, Chaco y Formosa.",
+  "Las autoridades de la Empresa Distribuidora de Electricidad de Salta (EDESA) y la Empresa de Distribución Eléctrica de Tucumán (EDET) explicaron que la falla fue ajena a sus empresas y producto de la salida de servicio de la estación mencionada, la cual impactó en una extensa zona del NOA. La entidad CAMMESA también reportó incidentes en Catamarca y coordinó el restablecimiento gradual del servicio. El apagón se produjo en un momento de fuerte demanda de energía, con temperaturas que superaron los 47 grados en Tucumán y 38 grados en Salta, en medio de una intensa ola de calor que elevó el uso de aire acondicionado y otros equipos de refrigeración.",
+  "Un informe técnico atribuido a Transener señaló que la prevalencia de equipos de aire acondicionado convencionales puede producir picos de consumo cuando vuelven a funcionar tras cortes de tensión, lo que genera una demanda adicional que sobrecarga la infraestructura energética, que opera cerca de sus límites. Esta situación agrava la vulnerabilidad del sistema y la recurrente aparición de apagones masivos en la región ha puesto en debate la necesidad de inversiones para fortalecer y modernizar la red eléctrica.",
+  "En las provincias afectadas, el apagón tuvo diferentes niveles de impacto. Por ejemplo, en Jujuy se reportaron cortes en varios barrios y localidades del interior, aunque en la tarde se comenzó a normalizar el servicio en algunas zonas. En Salta, la energía volvió en la capital y sectores adyacentes. En Tucumán y Santiago del Estero también se registraron interrupciones parciales que fueron siendo corregidas progresivamente."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "apagón",
+  "NOA",
+  "Energía"
+ ],
+ "fecha": "2026-12-23T22:29:18-03:00",
+ "importancia": 7,
+ "fuentes": [
+  {
+   "medio": "Ámbito",
+   "titulo": "Un nuevo apagón afectó al NOA en medio de una fuerte ola de calor",
+   "link": "https://www.ambito.com/energia/apagon-masivo-salta-y-el-norte-argentino-medio-una-fuerte-ola-calor-un-dia-la-navidad-n6359238"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "Un nuevo apagón masivo dejó sin luz a 10 provincias del Norte argentino en plena ola de calor: apuntan al uso de aires acondicionados",
+   "link": "https://www.perfil.com/sociedad/un-nuevo-apagon-masivo-dejo-sin-luz-a-10-provincias-del-norte-en-plena-ola-de-calor-apuntan-al-uso-de-aires-acondicionados-aersk8E2HACh"
+  },
+  {
+   "medio": "TN",
+   "titulo": "Vecinos de Clorinda recibieron bolsones de alimentos, pero reclaman respuestas en medio de las inundaciones: “Piensan que vamos a callarnos”",
+   "link": "https://tn.com.ar/sociedad/2026/12/23/vecinos-de-clorinda-recibieron-bolsones-de-alimentos-pero-reclaman-respuestas-del-gobierno-piensan-que-vamos-a-callarnos/"
+  },
+  {
+   "medio": "Clarín",
+   "titulo": "El intendente de Clorinda pidió autoevacuarse en zonas elevadas de la ciudad y habló de creciente \"sin precedentes\"",
+   "link": "https://www.clarin.com/sociedad/intendente-clorinda-pidio-autoevacuarse-zonas-elevadas-ciudad-hablo-creciente-precedentes_0_hg9Sf2qJoV.html"
+  }
+ ],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1610028290816-5d937a395a49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8Mnx8ZWxlY3RyaWMlMjBwb3dlciUyMG91dGFnZXxlbnwxfDB8fHwxNzk4MDc1NzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Andrey Metelev / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/silhouette-of-electric-post-during-sunset-qpAOxji4dAo"
+ }
+}
