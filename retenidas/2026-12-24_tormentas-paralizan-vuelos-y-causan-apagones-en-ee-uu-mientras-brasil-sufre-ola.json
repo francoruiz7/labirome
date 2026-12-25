@@ -1,0 +1,102 @@
+{
+ "slug": "tormentas-paralizan-vuelos-y-causan-apagones-en-ee-uu-mientras-brasil-sufre-ola",
+ "titulo": "Tormentas paralizan vuelos y causan apagones en EE.UU. mientras Brasil sufre ola de calor récord en Navidad",
+ "bajada": "Estados Unidos enfrenta cancelaciones masivas de vuelos y cortes de luz por un temporal invernal, y Brasil registra temperaturas extremas con alerta roja en más de 2.000 municipios.",
+ "cuerpo": [
+  "Una potente tormenta invernal azota a Estados Unidos en la previa de Navidad, afectando desde el centro hasta la costa este del país. El fenómeno provocó la cancelación de al menos 700 vuelos y retrasos en más de 10.000, según La Nación y Clarín. El aeropuerto LaGuardia en Nueva York es uno de los más afectados, con suspensión temporal de vuelos debido a los fuertes vientos.",
+  "Más de 244.000 usuarios permanecen sin electricidad, principalmente en Nueva York, Michigan, Nueva Jersey, Washington y Pensilvania, de acuerdo con datos de PowerOutage.com citados por Clarín. La tormenta dejó al menos dos víctimas fatales: una en Texas tras un tornado y otra en Minnesota por un accidente de tránsito derivado del mal tiempo. Además, hay alertas por intensas nevadas, inundaciones y vientos que superan los 90 km/h en varias regiones.",
+  "Mientras tanto, Brasil vive una Navidad con temperaturas extremas, alcanzando los 43°C en Río de Janeiro y una sensación térmica de 44°C, informó TN. Más de 106 millones de brasileños en más de 2.000 municipios están bajo alerta roja por una ola de calor que supera los promedios históricos en hasta siete grados y podría extenderse hasta el 1 de enero, según el Instituto Nacional de Meteorología y Climatempo.",
+  "El calor extremo ha saturado los servicios sanitarios en Río de Janeiro, donde las consultas aumentaron un 30% en los últimos días, señaló el alcalde Eduardo Cavaliere. Para mitigar riesgos, la ciudad abrió espacios públicos con agua potable, sombra y aire acondicionado, y contempla suspender actividades al aire libre si las condiciones se vuelven peligrosas. Paralelamente, el sur de Brasil enfrenta tormentas y posibles inundaciones durante las festividades, ampliando el impacto climático en el país."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "Tormentas",
+  "Calor extremo",
+  "Estados Unidos",
+  "Brasil",
+  "Navidad 2023"
+ ],
+ "fecha": "2026-12-24T22:20:32-03:00",
+ "importancia": 6,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Un feroz temporal azota Estados Unidos en la previa de Navidad: 400 vuelos cancelados y 244.000 personas sin luz",
+   "link": "https://www.clarin.com/mundo/feroz-temporal-azota-estados-unidos-previa-navidad-400-vuelos-cancelados-244000-personas-luz_0_2YzRB0jMTv.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Caos en los aeropuertos y apagones: las tormentas y las inundaciones complican la Navidad en EE.UU.",
+   "link": "https://www.lanacion.com.ar/estados-unidos/caos-en-los-aeropuertos-y-apagones-las-tormentas-y-las-inundaciones-complican-la-navidad-en-eeuu-nid24122026/"
+  },
+  {
+   "medio": "TN",
+   "titulo": "Navidad con calor extremo en Brasil: Río de Janeiro alcanzó los 43 °C y hay alerta roja en más de 2000 municipios",
+   "link": "https://tn.com.ar/internacional/2026/12/24/navidad-con-calor-extremo-en-brasil-rio-de-janeiro-alcanzo-los-43-c-y-hay-alerta-roja-en-mas-de-2000-municipios/"
+  }
+ ],
+ "observaciones": [
+  {
+   "dato": "al menos 700 vuelos cancelados y retrasos en más de 10.000",
+   "problema": "La Nación reporta más de 700 vuelos cancelados y más de 10.000 retrasos, mientras Clarín indica 424 cancelados y 2.177 demorados; hay imprecisión en cifras",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "LaGuardia en Nueva York es uno de los más afectados, con suspensión temporal de vuelos debido a los fuertes vientos",
+   "problema": "Clarín confirma suspensión temporal de vuelos en LaGuardia por vientos fuertes",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Más de 244.000 usuarios permanecen sin electricidad en Nueva York, Michigan, Nueva Jersey, Washington y Pensilvania",
+   "problema": "Clarín indica 244.000 usuarios sin luz principalmente en esos estados, coincidente",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Tormenta dejó al menos dos víctimas fatales: una en Texas por tornado y otra en Minnesota por accidente de tránsito",
+   "problema": "Clarín confirma dos muertos: uno en Texas por tornado y otro en Minnesota por accidente",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Alertas por nevadas intensas, inundaciones y vientos que superan los 90 km/h en varias regiones",
+   "problema": "Clarín menciona rachas de viento hasta 90 km/h en Nueva York y nevadas intensas en Grandes Lagos, compatibles",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Brasil con temperaturas de 43°C en Río y sensación térmica de 44°C",
+   "problema": "TN confirma 43°C y sensación térmica de 44°C en Río de Janeiro",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Más de 106 millones de brasileños en más de 2.000 municipios bajo alerta roja por ola de calor",
+   "problema": "TN indica 106,4 millones y más de 2.000 municipios bajo alerta",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "La ola supera promedios históricos en hasta siete grados y podría extenderse hasta 1 de enero",
+   "problema": "TN indica superación de 5 a 7 grados el promedio y duración hasta 1 de enero, coincidente",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Consultas en servicios sanitarios de Río subieron un 30% según alcalde Eduardo Cavaliere",
+   "problema": "TN cita a Eduardo Cavaliere confirmando aumento del 30% en consultas sanitarias",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Ciudad abrió espacios con agua potable, sombra y aire acondicionado y contempla suspender actividades al aire libre si es peligroso",
+   "problema": "TN describe esas medidas adoptadas por la alcaldía, coincidente",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Sur de Brasil enfrenta tormentas y posibles inundaciones durante las festividades",
+   "problema": "TN menciona esa situación en el sur del país",
+   "gravedad": "ninguna"
+  }
+ ],
+ "copias": [],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1664622073666-598a51c5f79c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8Mnx8YWlycG9ydCUyMHNub3dzdG9ybXxlbnwxfDB8fHwxNzk4MTYxNjUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Dmitry Ant / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/a-plane-on-the-snow-NHpNPDAioS0"
+ }
+}
