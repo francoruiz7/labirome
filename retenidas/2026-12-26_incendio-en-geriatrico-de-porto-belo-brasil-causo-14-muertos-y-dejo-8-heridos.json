@@ -1,0 +1,91 @@
+{
+ "slug": "incendio-en-geriatrico-de-porto-belo-brasil-causo-14-muertos-y-dejo-8-heridos",
+ "titulo": "Incendio en geriátrico de Porto Belo, Brasil, causó 14 muertos y dejó 8 heridos",
+ "bajada": "El siniestro ocurrió el viernes por la noche en una residencia para adultos mayores y generó el luto oficial en Santa Catarina.",
+ "cuerpo": [
+  "Un incendio de gran magnitud se produjo el viernes en la residencia para ancianos Lirio do Campo, ubicada en Porto Belo, estado de Santa Catarina, Brasil, donde murieron 14 personas y 8 resultaron heridas, según informó la alcaldía de Porto Belo y el Cuerpo de Bomberos Militar de Santa Catarina.",
+  "El fuego comenzó alrededor de las 19:24 en la residencia donde vivían adultos mayores, muchos con dificultades de movilidad y postrados en cama, lo que dificultó el rescate. Los bomberos desplazaron nueve vehículos, incluyendo autobombas, camiones cisterna y ambulancias, para controlar las llamas y ayudar a las víctimas. El fuego fue controlado y, durante horas posteriores, los bomberos siguieron trabajando en la remoción de escombros por la amenaza de colapsos en la estructura destruida.",
+  "Las autoridades locales informaron que las víctimas no fueron identificadas y que las causas del incendio siguen bajo investigación. En la investigación colaboran policías de ciudades cercanas como Camboriú, Brusque, Florianópolis y Joinville para esclarecer cómo comenzó el siniestro.",
+  "El gobernador de Santa Catarina, Jorginho Mello, lamentó la tragedia que ocurrió el día de Navidad, decretó luto oficial en el estado y expresó su solidaridad con las familias afectadas. Además, la Municipalidad de Porto Belo anunció siete días de duelo. En el lugar, familiares de las víctimas reciben apoyo psicológico y sanitario.",
+  "Las fuerzas de seguridad continúan trabajando en el lugar para asegurar la zona y avanzar en la investigación con el objetivo de brindar respuestas a los familiares de los fallecidos."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "Incendio",
+  "Brasil",
+  "Geriátrico"
+ ],
+ "fecha": "2026-12-26T13:51:45-03:00",
+ "importancia": 8,
+ "fuentes": [
+  {
+   "medio": "TN",
+   "titulo": "Impactante incendio en un geriátrico durante la Navidad: hay 14 muertos y 8 heridos",
+   "link": "https://tn.com.ar/internacional/2026/12/26/impactante-incendio-en-un-geriatrico-durante-la-navidad-hay-14-muertos-y-8-heridos/"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "Al menos 13 muertos y 8 heridos en el incendio de una residencia de ancianos en Brasil",
+   "link": "https://www.perfil.com/internacional/al-menos-13-muertos-y-8-heridos-en-el-incendio-de-una-residencia-de-ancianos-en-brasil-aqHVl2k8J3Sc"
+  }
+ ],
+ "observaciones": [
+  {
+   "dato": "El siniestro ocurrió el viernes por la noche",
+   "problema": "La nota menciona que el incendio ocurrió el viernes por la noche, mientras que la Fuente 2 dice que comenzó hacia las 19:30 y la Fuente 1 señala 19:24; en general, es correcto aunque hay una pequeña diferencia horaria en la fuente 2",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "residencia para ancianos Lirio do Campo",
+   "problema": "En la Fuente 2 el nombre es 'Casa de Repouso Lírios do Campo', mientras que en la nota y Fuente 1 es 'Lirio do Campo'; hay una pequeña diferencia en el nombre (plural y categoría)",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "murieron 14 personas y 8 resultaron heridas",
+   "problema": "La Fuente 1 confirma 14 muertos y 8 heridos; la Fuente 2 menciona al menos 13 muertos y 8 heridos, sin confirmar el 14",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "incendio ocurrió el día de Navidad",
+   "problema": "Ambas fuentes confirman que el incendio ocurrió el 25 de diciembre, día de Navidad",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "El gobernador de Santa Catarina, Jorginho Mello",
+   "problema": "Nombre y cargo coinciden en las fuentes",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Luto oficial en el estado y 7 días de duelo en Porto Belo",
+   "problema": "La Fuente 1 menciona los siete días de luto decretados por la ciudad y el luto oficial decretado por el gobernador en todo el estado; Fuente 2 solo menciona el luto oficial en el estado",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "El fuego comenzó alrededor de las 19:24",
+   "problema": "La Fuente 1 menciona 19:24 y la Fuente 2 un inicio a las 19:30 hrs; la diferencia es pequeña y ambas indican la tarde-noche del viernes",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "Alcaldía de Porto Belo y Bomberos Militar de Santa Catarina informaron las cifras y detalles",
+   "problema": "Fuentes confirman la información, incluyendo declaraciones oficiales",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Policías de Camboriú, Brusque, Florianópolis y Joinville colaboran en la investigación",
+   "problema": "Fuente 1 confirma esta colaboración, fuente 2 menciona sólo Policía de Santa Catarina; por lo tanto, el dato tiene respaldo en al menos una fuente",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Familiares están siendo atendidos con apoyo psicológico y sanitario",
+   "problema": "Fuente 2 menciona ayuda psicológica en una iglesia para familiares; Fuente 1 señala apoyo psicológico y sanitario en el lugar, coincidente",
+   "gravedad": "ninguna"
+  }
+ ],
+ "copias": [],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1576707995936-a6cffe26ef7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8MXx8ZmlyZSUyMGVtZXJnZW5jeSUyMHJlc3BvbnNlfGVufDF8MHx8fDE3OTgzMDM5MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Matt C / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/firefighters-spraying-water-on-fire-newCTAG6kPE"
+ }
+}

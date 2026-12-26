@@ -38,5 +38,11 @@
    "link": "https://www.infobae.com/deportes/2026/12/25/las-fotos-del-festejo-navideno-de-lionel-messi-antonella-roccuzzo-y-sus-tres-hijos-el-detalle-en-la-decoracion/"
   }
  ],
- "imagen": null
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1671923856673-8355dc4a636a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8NHx8ZmFtaWx5JTIwd2l0aCUyMGNoaWxkcmVuJTIwY2hyaXN0bWFzfGVufDF8MHx8fDE3OTgzMDM4NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Melanie Rosillo Galvan / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/a-man-and-woman-kissing-a-baby-in-front-of-a-christmas-tree-NoOcIyE_7K8"
+ },
+ "foto_revisada": 2
 }
