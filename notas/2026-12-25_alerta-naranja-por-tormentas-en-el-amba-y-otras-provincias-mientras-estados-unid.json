@@ -1,0 +1,45 @@
+{
+ "slug": "alerta-naranja-por-tormentas-en-el-amba-y-otras-provincias-mientras-estados-unid",
+ "titulo": "Alerta naranja por tormentas en el AMBA y otras provincias mientras Estados Unidos enfrenta una tormenta invernal",
+ "bajada": "El Servicio Meteorológico Nacional emitió una alerta naranja para la Ciudad de Buenos Aires, el Gran Buenos Aires y varias provincias por fuertes lluvias, granizo y ráfagas. Al mismo tiempo, una tormenta invernal afecta el este y medio oeste de Estados Unidos, causando retrasos y accidentes.",
+ "cuerpo": [
+  "El organismo meteorológico oficial, el SMN, declaró una alerta de nivel naranja para tormentas este viernes que impacta en el Área Metropolitana de Buenos Aires (AMBA), la Ciudad de Buenos Aires y cinco provincias más. Se prevén lluvias intensas en lapsos breves, caída de granizo de diversos tamaños, ráfagas fuertes de hasta 100 km/h y frecuentes descargas eléctricas. El SMN advierte que estas condiciones pueden representar un riesgo para las personas, sus vidas y sus bienes.",
+  "La zona bajo alerta naranja abarca también las regiones norte, centro y oeste de Córdoba; además de las áreas norte y este de San Luis; el sur de La Rioja; la porción sur de Santa Fe; las zonas este y sur de Entre Ríos, junto al noreste de Buenos Aires, que incluye la Ciudad Autónoma. De manera paralela, hay una alerta amarilla vigente en otras ocho provincias donde se esperan tormentas de intensidad variable, algunas con ráfagas que podrían llegar a los 90 km/h y la presencia de granizo. El organismo recomienda mantener precaución y evitar realizar actividades al aire libre."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "Alerta meteorológica",
+  "Tormentas",
+  "Clima Estados Unidos"
+ ],
+ "fecha": "2026-12-25T22:11:22-03:00",
+ "importancia": 7,
+ "fuentes": [
+  {
+   "medio": "La Nación",
+   "titulo": "Tras el diluvio, el SMN elevó a naranja el alerta por tormentas para el AMBA y otras cinco provincias",
+   "link": "https://www.lanacion.com.ar/sociedad/diluvio-en-buenos-aires-hay-alerta-naranja-por-tormentas-en-el-amba-y-amarilla-en-otras-ocho-nid25122026/"
+  },
+  {
+   "medio": "Ámbito",
+   "titulo": "Alerta naranja por tormentas en el AMBA: cuándo llegan las lluvias más fuertes y cómo seguirá el tiempo",
+   "link": "https://www.ambito.com/informacion-general/tormenta-el-amba-cuando-llueve-y-como-sigue-el-tiempo-el-fin-semana-n6359732"
+  },
+  {
+   "medio": "TN",
+   "titulo": "El Servicio Meteorológico Nacional emitió una alerta naranja por tormentas en la Ciudad de Buenos Aires",
+   "link": "https://tn.com.ar/sociedad/2026/12/25/alerta-amarilla-por-tormentas-en-buenos-aires-a-que-hora-llegarian-las-lluvias-el-25-de-diciembre/"
+  },
+  {
+   "medio": "Clarín",
+   "titulo": "Una fuerte tormenta invernal causa retrasos de vuelos y accidentes en Estados Unidos en plena Navidad",
+   "link": "https://www.clarin.com/mundo/fuerte-tormenta-invernal-causa-retrasos-vuelos-accidentes-estados-unidos-plena-navidad_0_RAjy9iesBK.html"
+  }
+ ],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1597952681778-21b365d312ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8MXx8c3Rvcm0lMjBjbG91ZHMlMjBjaXR5fGVufDF8MHx8fDE3OTgyNDc0OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Thula Na / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/a-storm-is-coming-in-over-a-city-RM_kkw2LsMU"
+ }
+}

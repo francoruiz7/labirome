@@ -31,5 +31,11 @@
    "link": "https://www.perfil.com/deportes/los-100-mejores-futbolistas-de-2026-segun-the-guardian-la-controvertida-ubicacion-de-lionel-messi-aoxVV6T684ar"
   }
  ],
- "imagen": null
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/FWC_2018_-_Group_D_-_ARG_v_ISL_-_Messi_penalty_kick.jpg/1280px-FWC_2018_-_Group_D_-_ARG_v_ISL_-_Messi_penalty_kick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Voltmetro / Wikimedia Commons",
+  "licencia": "CC BY-SA 4.0",
+  "enlace": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_ARG_v_ISL_-_Messi_penalty_kick.jpg"
+ },
+ "foto_revisada": 2
 }
