@@ -36,5 +36,11 @@
    "link": "https://tn.com.ar/deportes/basquetbol/2026/12/26/lebron-james-se-enfrento-a-su-hijo-bronny-y-marco-un-hito-historico-en-la-nba/"
   }
  ],
- "imagen": null
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/LeBron_James%2C_Paris_2024.jpg/1280px-LeBron_James%2C_Paris_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Clément Bardot / Wikimedia Commons",
+  "licencia": "CC BY-SA 4.0",
+  "enlace": "https://commons.wikimedia.org/wiki/File:LeBron_James,_Paris_2024.jpg"
+ },
+ "foto_revisada": 2
 }

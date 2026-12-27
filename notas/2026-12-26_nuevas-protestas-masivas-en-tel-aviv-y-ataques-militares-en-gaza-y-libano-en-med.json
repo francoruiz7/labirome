@@ -1,0 +1,49 @@
+{
+ "slug": "nuevas-protestas-masivas-en-tel-aviv-y-ataques-militares-en-gaza-y-libano-en-med",
+ "titulo": "Nuevas protestas masivas en Tel Aviv y ataques militares en Gaza y Líbano en medio de la crisis israelí",
+ "bajada": "Miles protestan contra el gobierno en Israel luego del llamado de Netanyahu, mientras el Ejército israelí ataca a líderes de Hamas y Hezbolá en Gaza y Beirut.",
+ "cuerpo": [
+  "Este sábado, miles de manifestantes en Tel Aviv se movilizaron contra el gobierno del primer ministro actual, Benjamin Netanyahu, tras un llamado del propio ex primer ministro, según informaron Clarín y La Nación. La protesta tuvo momentos de violencia, con enfrentamientos con la policía, quemas de escombros y bloqueo de vías principales de la ciudad. Más de 2.000 efectivos fueron desplegados para contener la movilización. La policía confirmó que 5 agentes resultaron heridos y 3 personas fueron detenidas, mientras que el servicio nacional de emergencias reportó 67 heridos, entre ellos 16 policías, y 14 detenidos hospitalizados.",
+  "La tensión política en Israel se intensificó desde la investidura de Netanyahu el 10 de diciembre, apoyada por una coalición que incluye diputados árabes israelíes, hecho que la oposición cuestiona y presenta como una amenaza para el país. Durante las protestas se escucharon consignas y ataques racistas contra la minoría árabe israelí. El propio Netanyahu en un discurso pidió a sus seguidores evitar la violencia y las expresiones de odio, afirmando: \"No levanten la mano contra un agente de policía. No pidan la muerte de los árabes, no pidan la muerte de nadie\".",
+  "En paralelo, el Ejército de Israel llevó a cabo ataques aéreos en Gaza y Beirut. En la Franja de Gaza abatió a Shakeeb Owewi, jefe del cuartel general de Hamas para Cisjordania, señalado por Israel como responsable de la planificación de atentados contra civiles y soldados. También eliminaron a tres integrantes del brazo armado de Hamas acusados de querer reconstruir capacidades militares, según informó Infobae con datos de The Times of Israel y Europa Press.",
+  "En Líbano, según Perfil, las fuerzas israelíes atacaron con un bombardeo aéreo un departamento en Dohat al Hoss, en Beirut, donde impactaron al jefe del Estado Mayor de Hezbolá, Bilal Abu Issa, quien probablemente murió en el ataque, aunque no fue confirmada la muerte. Este operativo fue el más cercano a la capital libanesa desde el alto el fuego acordado en junio. El Ejército israelí justificó el ataque afirmando que Abu Issa tenía un rol central en la reconstrucción militar de Hezbolá y representaba una amenaza directa.",
+  "Estos eventos reflejan el complejo escenario de inestabilidad política y militar que atraviesa Israel y la región, con protestas internas y operaciones militares contra grupos considerados terroristas por Jerusalén."
+ ],
+ "seccion": "Política",
+ "etiquetas": [
+  "Israel",
+  "protestas",
+  "Hamas",
+  "Hezbolá"
+ ],
+ "fecha": "2026-12-26T21:47:12-03:00",
+ "importancia": 8,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Miles de manifestantes volvieron a protestar en Tel Aviv contra el gobierno de Israel entre nuevos choques con la policía",
+   "link": "https://www.clarin.com/mundo/miles-manifestantes-volvieron-protestar-tel-aviv-gobierno-israel-nuevos-choques-policia_0_ymK8XGLbdf.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Una marcha convocada por Netanyahu dejó 67 heridos y atacaron al rabino del Muro de los Lamentos",
+   "link": "https://www.lanacion.com.ar/el-mundo/una-marcha-convocada-por-netanyahu-dejo-67-heridos-y-atacaron-al-rabino-del-muro-de-los-lamentos-nid26122026/"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "El Ejército israelí abatió en Gaza al jefe del cuartel general de Hamas para Cisjordania durante un ataque aéreo",
+   "link": "https://www.infobae.com/america/mundo/2026/12/27/el-ejercito-israeli-abatio-en-gaza-al-jefe-del-cuartel-general-de-hamas-para-cisjordania-durante-un-ataque-aereo/"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "Israel atacó al jefe militar de Hezbolá cerca de Beirut y aseguró que probablemente lo mató",
+   "link": "https://www.perfil.com/internacional/israel-afirmo-que-mato-al-jefe-del-estado-mayor-de-hezbola-en-un-ataque-en-el-centro-de-libano-abZZZ4V4Jicm"
+  }
+ ],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1726048578270-02cccf6ef52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8M3x8aXNyYWVsJTIwcHJvdGVzdCUyMGNyb3dkfGVufDF8MHx8fDE3OTgzMzI0NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Arik Shraga / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/a-large-group-of-people-holding-flags-and-signs-OnvRP7vVfpE"
+ }
+}
