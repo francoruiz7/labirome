@@ -1,0 +1,45 @@
+{
+ "slug": "alerta-por-tormentas-severas-y-aumento-de-precipitaciones-en-varias-provincias-d",
+ "titulo": "Alerta por tormentas severas y aumento de precipitaciones en varias provincias de Argentina",
+ "bajada": "El Servicio Meteorológico Nacional emitió alertas por tormentas y vientos fuertes en Buenos Aires y el NEA, donde las lluvias intensas agravan la situación de las comunidades ribereñas.",
+ "cuerpo": [
+  "La última semana de diciembre de 2026 estará marcada por cambios meteorológicos bruscos en Argentina, con episodios de calor intenso, tormentas y un posterior descenso de temperaturas, según informó La Nación.",
+  "El avance de un frente frío desde la Patagonia generará lluvias y tormentas desde la región central hacia el norte del país, afectando provincias como Chaco, Formosa, Misiones, Corrientes y Santa Fe con acumulados que podrían superar localmente los 80 milímetros y, en algunos sectores del NEA, hasta 200 milímetros en 48 horas.",
+  "Estos fenómenos se suman a una situación crítica en el Litoral donde, según Ámbito, la creciente del río Paraná preocupa especialmente en Paso de la Patria, Corrientes, donde el nivel alcanzó casi los 8,90 metros, provocando zonas aisladas y autoevacuaciones. Las autoridades brindan asistencia con insumos básicos y trabajan en rutas alternativas mientras aguardan un cambio en las próximas 72 a 96 horas.",
+  "La Municipalidad de Corrientes tomó medidas preventivas en la costanera norte ante riesgos de derrumbes por erosión, mientras que en Formosa ya se contabilizan cerca de 14.000 personas que debieron abandonar sus hogares por inundaciones.",
+  "El Instituto Nacional del Agua advirtió que entre el 30 y 31 de diciembre habrá lluvias significativas en la cuenca media del Plata, con un pronóstico que anticipa que la situación podría agravarse en el Litoral y el norte entrerriano durante la primera quincena de enero.",
+  "En la Ciudad Autónoma de Buenos Aires, el Servicio Meteorológico Nacional emitió una alerta amarilla vigente desde la noche del martes 29 hasta la madrugada del miércoles 30 de diciembre, con tormentas que podrían incluir granizo, abundantes precipitaciones y ráfagas de viento de hasta 90 km/h, y una nueva advertencia por vientos para la tarde del miércoles, informó TN y Ámbito.",
+  "Antes de la llegada del frente frío, las temperaturas alcanzarán valores cercanos a los 40 °C en zonas de La Rioja y Catamarca, mientras que en la costa bonaerense, como en Mar del Plata, se pronostican máximas cercanas a 31 °C, con un cambio de viento que provocará un enfriamiento rápido durante la tarde, explicó La Nación."
+ ],
+ "seccion": "Sociedad",
+ "etiquetas": [
+  "clima",
+  "tormentas",
+  "inundaciones"
+ ],
+ "fecha": "2026-12-29T22:54:01-03:00",
+ "importancia": 7,
+ "fuentes": [
+  {
+   "medio": "La Nación",
+   "titulo": "Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas severas y acumulados destacados en todas estas provincias de la Argentina",
+   "link": "https://www.lanacion.com.ar/sociedad/llega-un-brusco-cambio-de-tiempo-antes-de-ano-nuevo-alerta-por-inestabilidad-tormentas-severas-y-nid28122026/"
+  },
+  {
+   "medio": "Ámbito",
+   "titulo": "Alerta amarilla por tormentas y vientos en la Ciudad de Buenos Aires: se esperan ráfagas de hasta 90 km/h",
+   "link": "https://www.ambito.com/informacion-general/alerta-amarilla-tormentas-y-vientos-la-ciudad-buenos-aires-se-esperan-rafagas-90-kmh-n6360811"
+  },
+  {
+   "medio": "TN",
+   "titulo": "Alerta amarilla por tormentas para este martes 29 de diciembre en CABA",
+   "link": "https://tn.com.ar/clima/alertas/2026/12/29/alerta-amarilla-por-tormentas-para-este-martes-29-de-diciembre-en-caba/"
+  }
+ ],
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Pe%C3%B1a_con_Peppo_02.jpg/1280px-Pe%C3%B1a_con_Peppo_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Casa Rosada Argentina / Wikimedia Commons",
+  "licencia": "CC BY 2.5 ar",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_con_Peppo_02.jpg"
+ }
+}
