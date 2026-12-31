@@ -32,5 +32,11 @@
    "link": "https://www.infobae.com/teleshow/2026/12/30/las-mejores-fotos-de-la-mansion-de-tres-pisos-y-muelle-privado-que-wanda-nara-vende-en-nordelta-cual-es-el-precio/"
   }
  ],
- "imagen": null
+ "imagen": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Teatro_Colon-rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Peterwchen / Wikimedia Commons",
+  "licencia": "CC BY-SA 4.0",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Teatro_Colon-rear.jpg"
+ },
+ "foto_revisada": 2
 }
