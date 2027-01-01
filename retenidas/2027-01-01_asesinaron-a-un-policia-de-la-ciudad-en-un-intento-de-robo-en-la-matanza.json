@@ -1,0 +1,118 @@
+{
+ "slug": "asesinaron-a-un-policia-de-la-ciudad-en-un-intento-de-robo-en-la-matanza",
+ "titulo": "Asesinaron a un policía de la Ciudad en un intento de robo en La Matanza",
+ "bajada": "Detuvieron a dos hombres de 21 y 25 años sospechosos del homicidio ocurrido frente a la casa de la víctima en San Justo, el 31 de diciembre.",
+ "cuerpo": [
+  "Un policía de la Ciudad de 27 años fue asesinado a tiros durante la madrugada del 1 de enero en un intento de robo en el partido de La Matanza. La víctima, identificada como Federico Agustín Salazar, estaba de franco y salía de su vivienda acompañado por su pareja cuando fue interceptado por delincuentes que intentaron robarle el auto.",
+  "Los atacantes dispararon desde un auto contra Salazar y escaparon del lugar. La víctima fue trasladada al Hospital Interzonal General de Agudos Diego Paroissien, donde ingresó sin vida. Su pareja presenció el hecho. La investigación permitió identificar uno de los vehículos usados por los delincuentes, un Volkswagen Golf negro que había sido robado y contaba con rastreo satelital. Tras allanamientos realizados por la DDI La Matanza y el Grupo Táctico Operativo, fueron detenidos dos hombres de 21 y 25 años sospechados de haber cometido el crimen. Se secuestraron dos pistolas y dos celulares. Se continúa investigando para determinar la participación de cada detenido y esclarecer el caso.",
+  "El jefe de Gobierno porteño, Jorge Macri, se expresó en redes sociales diciendo: \"No vamos a parar hasta ver a los asesinos pudriéndose en la cárcel\", y envió sus condolencias a la familia, amigos y compañeros del agente. También hubo manifestaciones de pesar desde la provincia de Buenos Aires."
+ ],
+ "seccion": "Policiales",
+ "etiquetas": [
+  "Policía",
+  "La Matanza"
+ ],
+ "fecha": "2027-01-01T15:51:59-03:00",
+ "importancia": 9,
+ "fuentes": [
+  {
+   "medio": "Perfil",
+   "titulo": "Asesinaron a un policía de la Ciudad en un intento de robo frente a su casa en La Matanza",
+   "link": "https://www.perfil.com/sociedad/asesinaron-a-un-policia-de-la-ciudad-en-un-intento-de-robo-frente-a-su-casa-en-la-matanza-arpS92A91GW7"
+  },
+  {
+   "medio": "Clarín",
+   "titulo": "La Matanza: asesinaron a tiros a un policía de la Ciudad poco antes del brindis de Año Nuevo",
+   "link": "https://www.clarin.com/policiales/isidro-casanova-mataron-tiros-policia-ciudad-brindis-ano-nuevo_0_lhjaUewdB2.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en La Matanza",
+   "link": "https://www.lanacion.com.ar/seguridad/en-un-intento-de-robo-mataron-a-un-oficial-de-la-policia-de-la-ciudad-delante-de-su-novia-en-la-nid01012027/"
+  },
+  {
+   "medio": "TN",
+   "titulo": "Detuvieron a dos sospechosos por el crimen del policía de la Ciudad en La Matanza",
+   "link": "https://tn.com.ar/policiales/2027/01/01/detuvieron-a-dos-sospechosos-por-el-crimen-del-policia-de-la-ciudad-en-la-matanza/"
+  }
+ ],
+ "observaciones": [
+  {
+   "dato": "fue asesinado a tiros en la noche del 31 de diciembre",
+   "problema": "la fuente 3 indica que el homicidio fue a las 23:15 del 31 de diciembre, confirmado en otras fuentes, pero no se especifica 'noche' literal",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "la víctima se llamaba Federico Agustín Salazar",
+   "problema": "en fuentes 2 y 3 se escribe 'Zalazar' con 'Z' y solo la fuente 1 usa 'Salazar' con 'S'; hay inconsistencia en el apellido",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "fue trasladado al Hospital Interzonal General de Agudos Diego Paroissien, donde ingresó sin vida",
+   "problema": "fuente 1 dice que ingresó con una herida de bala y murió allí, fuente 2 y 4 indican que ingresó sin vida, fuente 3 indica en principio tenía un orificio de bala; la nota asume sin vida sin matizar",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "La víctima estaba acompañada por su pareja cuando fue interceptado",
+   "problema": "las fuentes indican que estaba con su novia/pareja cuando ocurrió el hecho, correcto",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "los atacantes dispararon desde un auto contra Salazar y escaparon",
+   "problema": "las fuentes coinciden en que los disparos provinieron desde un auto y los atacantes escaparon",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Dos hombres de 21 y 25 años fueron detenidos y sospechados del homicidio",
+   "problema": "confirmado en fuentes 2, 3 y 4",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Se secuestraron dos pistolas y dos celulares",
+   "problema": "confirmado en fuente 3 y 4",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "El vehículo usado fue un Volkswagen Golf negro robado con rastreo satelital",
+   "problema": "confirmado en fuentes 3 y 4",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "El jefe de Gobierno porteño Jorge Macri dijo: 'No vamos a parar hasta ver a los asesinos pudriéndose en la cárcel'",
+   "problema": "citacion textual está en fuentes 1 y 3",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "la víctima tenía 27 años",
+   "problema": "confirmado en fuentes 1, 2 y 3",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "el hecho ocurrió en San Justo, partido de La Matanza",
+   "problema": "confirmado en todas las fuentes",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "Su pareja presenció el hecho",
+   "problema": "confirmado en fuente 1 y 3",
+   "gravedad": "ninguna"
+  },
+  {
+   "dato": "los detenidos se llaman Augusto Ezequiel González y Dylan Marcelo Pérez",
+   "problema": "solo fuente 2 da esos nombres; las demás no mencionan los nombres completos",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "los disparos causaron la muerte de la víctima",
+   "problema": "confirmado, salvo algunas variaciones menores en los reportes del número de disparos y herida",
+   "gravedad": "menor"
+  }
+ ],
+ "copias": [],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1606022831434-91293aebf25a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8MXx8cG9saWNlJTIwcGF0cm9sJTIwY2FyfGVufDF8MHx8fDE3OTg4Mjk1NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Michael Förtsch / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/police-car-with-flashing-emergency-lights-y5LaV9IEC_g"
+ }
+}
