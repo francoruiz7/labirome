@@ -1,0 +1,44 @@
+{
+ "slug": "hackeo-masivo-a-procesadora-prisma-bloquea-tarjetas-de-credito-en-argentina",
+ "titulo": "Hackeo masivo a procesadora Prisma bloquea tarjetas de crédito en Argentina",
+ "bajada": "Una falla de seguridad en Prisma, principal procesadora de pagos del país, comprometió datos de alrededor de un millón de tarjetas Visa, Mastercard y American Express, por lo que bancos bloquearon preventivamente las compras online.",
+ "cuerpo": [
+  "Prisma Medios de Pago, la principal empresa argentina procesadora de transacciones con tarjetas Visa, Mastercard y American Express, reconoció haber sufrido un acceso no autorizado que comprometió datos sensibles de usuarios. El incidente fue detectado el miércoles 30 de diciembre y notificado al Banco Central. Frente a esto, los bancos comenzaron a bloquear preventivamente las compras online con las tarjetas afectadas para evitar fraudes.",
+  "Usuarios de bancos como Banco Nación, Santander, Banco Provincia, ICBC, Macro y otros recibieron comunicaciones indicando el bloqueo de sus plásticos para compras electrónicas, y que serán reemplazados sin costo. Aunque las compras presenciales continúan habilitadas en muchos casos, se recomienda a los clientes revisar sus movimientos para detectar consumos no reconocidos. Prisma y las entidades trabajan con expertos en ciberseguridad para solucionar el problema y garantizar la protección de los usuarios."
+ ],
+ "seccion": "Policiales",
+ "etiquetas": [
+  "ciberataque",
+  "tarjetas de crédito"
+ ],
+ "fecha": "2026-12-31T22:55:46-03:00",
+ "importancia": 9,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Hackearon la empresa que procesa pagos de Visa, Mastercard y American Express, y miles de clientes no pueden usar sus tarjetas de crédito",
+   "link": "https://www.clarin.com/economia/bloquean-miles-tarjetas-credito-filtracion-datos-ciberataque-prisma_0_u08PV7CZCn.html"
+  },
+  {
+   "medio": "Ámbito",
+   "titulo": "Ciberataque en el sistema financiero: bloquean miles de tarjetas de crédito de distintos bancos tras hackeo",
+   "link": "https://www.ambito.com/finanzas/ciberataque-el-sistema-financiero-bloquean-miles-tarjetas-credito-distintos-bancos-hackeo-n6361580"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "Miles de familias comienzan 2027 con tarjetas bloqueadas por el hackeo a Prisma",
+   "link": "https://www.perfil.com/sociedad/hackearon-a-prisma-y-bloquearon-las-compras-online-con-miles-de-tarjetas-avMiL0t47kGp"
+  },
+  {
+   "medio": "TN",
+   "titulo": "Cómo saber si tu tarjeta de crédito fue bloqueada por el ataque hacker a Prisma",
+   "link": "https://tn.com.ar/tecno/novedades/2026/12/31/como-saber-si-tu-tarjeta-de-credito-fue-bloqueada-por-el-ataque-hacker-a-prisma/"
+  }
+ ],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1609429019995-8c40f49535a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8M3x8Y3JlZGl0JTIwY2FyZHMlMjBibG9ja2VkfGVufDF8MHx8fDE3OTg3Njg1NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "CardMapr.nl / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/debit-card-on-laptop-keyboard-s8F8yglbpjo"
+ }
+}
