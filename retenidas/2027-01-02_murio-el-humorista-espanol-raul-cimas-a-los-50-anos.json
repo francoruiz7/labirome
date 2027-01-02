@@ -1,0 +1,95 @@
+{
+ "slug": "murio-el-humorista-espanol-raul-cimas-a-los-50-anos",
+ "titulo": "Murió el humorista español Raúl Cimas a los 50 años",
+ "bajada": "El actor y comediante falleció de manera natural en su casa en Guadalajara, dejando un importante legado en la comedia española.",
+ "cuerpo": [
+  "El humorista y actor español Raúl Cimas murió en la madrugada del sábado 2 de enero en su domicilio de la provincia de Guadalajara, según confirmó el diario El País. Tenía 50 años y la causa de su fallecimiento se presume natural, posiblemente un infarto, a la espera de los resultados de la autopsia.",
+  "Cimas, nacido en Albacete el 5 de noviembre de 1976, fue un referente del humor alternativo en España. Alcanzó reconocimiento gracias a sus participaciones en programas como La hora chanante, Muchachada Nui y Poquita fe, esta última estrenada en 2023 y galardonada con el Premio Ondas a Mejor Serie de Comedia ese año. Además, tuvo destacadas intervenciones en cine y en el programa Ilustres ignorantes.",
+  "Sus colegas y seguidores expresaron conmoción y tristeza tras la noticia. Santiago Segura publicó una emotiva despedida destacando su talento y camaradería. Movistar Plus, plataforma donde Cimas trabajó, manifestó estar ‘‘consternados’’ y reconoció que el humorista deja ‘‘un vacío insustituible en el difícil arte de la comedia’’. Joaquín Reyes, su compañero de trayectoria, también lamentó la perdida, al igual que Emiliano García-Page, presidente de Castilla-La Mancha, región natal del humorista.",
+  "Raúl Cimas comenzó su carrera formando el Trío de Albacete con Joaquín Reyes y Ernesto Sevilla, grupo que luego incorporó a otros actores. Su humor se caracterizó por lo absurdo y lo cotidiano, con un estilo singular que lo transformó en una figura imprescindible del espectáculo español contemporáneo. Él mismo definía al humor como una ‘‘pastillita que te quita el dolor de cabeza unos segundos’’. Su fallecimiento representa una pérdida notable para la comedia española."
+ ],
+ "seccion": "Espectáculos",
+ "etiquetas": [
+  "Raúl Cimas",
+  "humorista español",
+  "Poquita fe"
+ ],
+ "fecha": "2027-01-02T14:27:21-03:00",
+ "importancia": 5,
+ "fuentes": [
+  {
+   "medio": "La Nación",
+   "titulo": "Murió el actor y humorista Raúl Cimas a los 50 años",
+   "link": "https://www.lanacion.com.ar/espectaculos/murio-el-actor-raul-cimas-a-los-50-anos-nid02012027/"
+  },
+  {
+   "medio": "TN",
+   "titulo": "Murió a los 50 años Raúl Cimas, el humorista español que brilló en “Poquita fe” y “Muchachada Nui”",
+   "link": "https://tn.com.ar/show/famosos/2027/01/02/murio-a-los-50-anos-raul-cimas-el-humorista-espanol-que-brillo-en-poquita-fe-y-muchachada-nui/"
+  }
+ ],
+ "observaciones": [
+  {
+   "dato": "El humorista y actor español Raúl Cimas murió en la madrugada del sábado 2 de enero en su domicilio de la provincia de Guadalajara",
+   "problema": "TN menciona que murió en su casa de Albalate de Zorita, localidad en Guadalajara, lo que es un detalle menor sobre especificidad de la localidad",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "la causa de su fallecimiento se presume natural, posiblemente un infarto, a la espera de los resultados de la autopsia",
+   "problema": "La Nación indica que la causa es natural y posiblemente un infarto, a la espera de autopsia, conforme a la nota",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "Cimas, nacido en Albacete el 5 de noviembre de 1976",
+   "problema": "Ambas fuentes confirman el nacimiento en Albacete el 5 de noviembre de 1976",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "Poquita fe, esta última estrenada en 2023 y galardonada con el Premio Ondas a Mejor Serie de Comedia ese año",
+   "problema": "TN confirma estreno en 2023 y Premio Ondas 2023 a Mejor Serie de Comedia",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "Sus colegas y seguidores expresaron conmoción y tristeza tras la noticia. Santiago Segura publicó una emotiva despedida destacando su talento y camaradería.",
+   "problema": "La Nación registra el mensaje emotivo de Santiago Segura y menciona reacciones de colegas y seguidores",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "Movistar Plus, plataforma donde Cimas trabajó, manifestó estar ‘‘consternados’’ y reconoció que el humorista deja ‘‘un vacío insustituible en el difícil arte de la comedia’’",
+   "problema": "TN y La Nación consignan mensaje similar de Movistar Plus con esas expresiones",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "Joaquín Reyes, su compañero de trayectoria, también lamentó la perdida, al igual que Emiliano García-Page, presidente de Castilla-La Mancha, región natal del humorista",
+   "problema": "TN y La Nación coinciden en estas manifestaciones públicas",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "Raúl Cimas comenzó su carrera formando el Trío de Albacete con Joaquín Reyes y Ernesto Sevilla",
+   "problema": "TN menciona esta formación y la amplía con otros nombres",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "Su humor se caracterizó por lo absurdo y lo cotidiano, con un estilo singular que lo transformó en una figura imprescindible del espectáculo español contemporáneo",
+   "problema": "El material indica esta caracterización del estilo humorístico de Cimas",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "Él mismo definía al humor como una ‘‘pastillita que te quita el dolor de cabeza unos segundos’’",
+   "problema": "La Nación cita frase similar atribuida a Cimas con matices y contexto similar: “El humor es la última tirita frente al dolor. Una pastillita que te quita el dolor de cabeza unos segundos",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "Su fallecimiento representa una pérdida notable para la comedia española",
+   "problema": "Ambas fuentes reflejan la importancia y la pérdida que implica su muerte para la comedia española",
+   "gravedad": "menor"
+  }
+ ],
+ "copias": [],
+ "imagen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2019_Barranquilla_%28Colombia%29_-_Fachada_del_Teatro_Col%C3%B3n.jpg/1280px-2019_Barranquilla_%28Colombia%29_-_Fachada_del_Teatro_Col%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Felipe Restrepo Acosta / Wikimedia Commons",
+  "licencia": "CC BY-SA 4.0",
+  "enlace": "https://commons.wikimedia.org/wiki/File:2019_Barranquilla_(Colombia)_-_Fachada_del_Teatro_Col%C3%B3n.jpg"
+ }
+}
