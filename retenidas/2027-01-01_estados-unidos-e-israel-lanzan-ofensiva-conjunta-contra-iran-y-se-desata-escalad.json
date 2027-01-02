@@ -1,0 +1,112 @@
+{
+ "slug": "estados-unidos-e-israel-lanzan-ofensiva-conjunta-contra-iran-y-se-desata-escalad",
+ "titulo": "Estados Unidos e Israel lanzan ofensiva conjunta contra Irán y se desata escalada de ataques",
+ "bajada": "La operación 'Alianza verdadera' incluyó bombardeos en varias ciudades iraníes y tuvo como blanco al líder supremo Mojtaba Khamenei, en tanto Irrán respondió con ataques con misiles contra Israel y sus aliados regionales.",
+ "cuerpo": [
+  "Entre los blancos principales se encontraban comandantes militares, lugares de lanzamiento de misiles y defensas aéreas ubicadas en las regiones central y occidental de Irán, informó el ejército israelí, resaltando la 'operación conjunta' realizada con Washington."
+ ],
+ "seccion": "Internacional",
+ "etiquetas": [
+  "Estados Unidos",
+  "Irán",
+  "Israel"
+ ],
+ "fecha": "2027-01-01T22:59:18-03:00",
+ "importancia": 10,
+ "fuentes": [
+  {
+   "medio": "Clarín",
+   "titulo": "Donald Trump justificó el ataque contra Irán y advirtió: \"Nunca tendrán un arma nuclear\"",
+   "link": "https://www.clarin.com/mundo/donald-trump-justifico-ataque-iran-advirtio-arma-nuclear_0_MlqKyE8Mft.html"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Quién es Mojtaba Khamenei, el líder supremo iraní que aseguran que fue blanco de uno de los ataques",
+   "link": "https://www.lanacion.com.ar/el-mundo/quien-es-mojtaba-khamenei-el-lider-supremo-irani-que-aseguran-que-fue-blanco-de-uno-de-los-ataques-nid01012027/"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán",
+   "link": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/"
+  },
+  {
+   "medio": "Ámbito",
+   "titulo": "Operación \"Alianza verdadera\": EEUU e Israel intentaron asesinar a Mojtaba Jameneí, líder supremo de Irán",
+   "link": "https://www.ambito.com/operacion-alianza-verdadera-eeuu-e-israel-intentaron-asesinar-mojtaba-jamenei-lider-supremo-iran-n6361748"
+  }
+ ],
+ "observaciones": [
+  {
+   "dato": "la operación 'Alianza verdadera' incluyó bombardeos en varias ciudades iraníes",
+   "problema": "Las fuentes mencionan seis ciudades específicas con bombardeos: Teherán, Mashhad, Isfahán, Tabriz, Khorramabad y Hamedan, pero la nota no menciona que son al menos seis ciudades ni precisa todas las ciudades atacadas",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "blanco al líder supremo Mojtaba Khamenei",
+   "problema": "Las fuentes mencionan que el líder supremo se llama Mojtaba Khamenei o Mojtaba Jameneí; ambos apellidos aparecen en notas distintas con predominancia de 'Khamenei' y 'Jameneí' como variantes fonéticas del mismo nombre, por lo que la nota no aclara que ambos apellidos se refieren a la misma persona",
+   "gravedad": "menor"
+  },
+  {
+   "dato": "Mojtaba Khamenei asumió el mando en marzo de 2026 tras el asesinato de su padre Alí Khamenei",
+   "problema": "Las fuentes confirman que Mojtaba asumió en marzo de 2026 tras el asesinato de su padre Alí Khamenei (v. Fuente 2, Fuente 4)",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "búnker ubicado en Mashhad, la ciudad natal del líder supremo Mojtaba Khamenei, fue uno de los blancos atacados",
+   "problema": "Confirmado por varias fuentes (Fuente 2, Fuente 4)",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "comandante del Cuerpo de la Guardia Revolucionaria Islámica, Ahmad Vahidi",
+   "problema": "Confirmado, el nombramiento y cargo de Ahmad Vahidi son coincidencias con las fuentes (Fuente 2, Fuente 4)",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "el ataque tuvo lugar cuando Khamenei y Vahidi se encontraban en ese búnker",
+   "problema": "Confirmado en fuentes (Fuente 2, Fuente 4)",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "Vahidi investigado internacionalmente por vínculo con atentado AMIA",
+   "problema": "Confirmado, se indica su vínculo y que es buscado por Interpol (Fuente 2, Fuente 4)",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "Operación conjunta entre EEUU e Israel, ataque con misiles, ataques aéreos y drones",
+   "problema": "Confirmado por Trump y ejército israelí en varias fuentes (Fuente 1, Fuente 3, Fuente 4)",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "Las ciudades atacadas fueron Teherán, Mashhad, Isfahán, Tabriz, Khorramabad y Hamedan",
+   "problema": "Confirmado, todas esas ciudades aparecen en al menos una de las fuentes (Fuente 3 y Fuente 4)",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "Escalada regional: Kuwait intercepta objetivos hostiles con defensa aérea",
+   "problema": "Confirmado, anunciado oficialmente por ejército de Kuwait (Fuente 3)",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "Arabia Saudita interceptó cinco misiles balísticos lanzados desde Irán hacia base con militares estadounidenses",
+   "problema": "Confirmado por Ministerio de Defensa saudí (Fuente 3)",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "Gadi Eisenkot justificó la ofensiva afirmando que la vía diplomática estaba agotada",
+   "problema": "Confirmado en Fuente 4 con declaración del primer ministro israelí Gadi Eisenkot",
+   "gravedad": "ninguno"
+  },
+  {
+   "dato": "Cita textual de Donald Trump en red social Truth Social justificando la ofensiva con \"misiles, ataques aéreos y drones, de una magnitud pocas veces vista en la era militar moderna\"",
+   "problema": "Confirmado en Fuente 1, exacta o muy próxima",
+   "gravedad": "ninguno"
+  }
+ ],
+ "copias": [],
+ "imagen": {
+  "url": "https://images.unsplash.com/photo-1796249521195-6bef9c38c86e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDk1MTk0fDB8MXxzZWFyY2h8Mnx8YWVyaWFsJTIwYXR0YWNrfGVufDF8MHx8fDE3OTg4NTUxODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credito": "Henry Möllers / Unsplash",
+  "licencia": "",
+  "enlace": "https://unsplash.com/photos/military-helicopters-flying-in-formation-01CaLjQl3Ag"
+ }
+}
